@@ -1,0 +1,44 @@
+{
+  "seeds": 3,
+  "folds": 8,
+  "n_gen": 2000,
+  "incumbent": "nsga2",
+  "margins": {
+    "delta_hv": 0.02,
+    "hv_train": 0.01,
+    "knee_sharpe": 0.05
+  },
+  "challengers": {
+    "nsga3": {
+      "delta_hv": 0.006653364360089481,
+      "hv_train": -0.012137866824565524,
+      "knee_sharpe": -0.0065390815891638865,
+      "runtime_ratio": 1.182332812932229,
+      "beats_nsga2": false,
+      "criteria_passed": []
+    },
+    "smsemoa": {
+      "delta_hv": 0.004847806368855817,
+      "hv_train": 0.012329638800759435,
+      "knee_sharpe": 0.09160200160200083,
+      "runtime_ratio": 1.2430574298334984,
+      "beats_nsga2": true,
+      "criteria_passed": [
+        "hv_train",
+        "knee_sharpe"
+      ]
+    },
+    "spea2": {
+      "delta_hv": 0.005204646734185886,
+      "hv_train": 0.003207039324995997,
+      "knee_sharpe": -0.002992177824769515,
+      "runtime_ratio": 7.594964710111977,
+      "beats_nsga2": false,
+      "criteria_passed": []
+    }
+  },
+  "switch": [
+    "smsemoa"
+  ],
+  "carbon_source": "BRSR firm-level Scope 1+2, 78 firms, FY2021-22..FY2024-25, as-of by publication date"
+}

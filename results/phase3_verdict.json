@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-15",
+  "checks": {
+    "A1 generation budget adequate": true,
+    "A2 seeds agree": true,
+    "A3 49-asset universe fine": false,
+    "A4 rebalancing assumption fair": true
+  },
+  "check_detail": {
+    "A1 generation budget adequate": {
+      "pass": true,
+      "rule": "hypervolume at 2000 generations within 0.5% of a 4000-generation reference, on the same as-of universe the walk-forward uses",
+      "measured": "worst probe fold 0.4231%, creep beyond the budget 0.2380%",
+      "why": "the budget finds the front the walk-forward then reports"
+    },
+    "A2 seeds agree": {
+      "pass": true,
+      "rule": "hypervolume spread across seeds < 2%, and pooling gains < 2% over the best seed",
+      "measured": "spread 0.1562%, pooling gain +0.1194%, mean pairwise IGD 0.0051",
+      "why": "pooling five seeds is a convenience, not a repair for an unreliable single run"
+    },
+    "A3 49-asset universe fine": {
+      "pass": false,
+      "rule": "the 49-asset arm must not trail a 30-asset arm by more than 0.05 on dHV or 0.10 on knee Sharpe",
+      "measured": "dHV gap +0.0403 (inside the 0.05 tolerance); knee Sharpe gap +0.2872 (outside the 0.10 tolerance, which is what fails it)",
+      "why": "EXPECTED FAILURE, REPORTED AND NOT ACTED ON. The 30-asset arm picks today's largest constituents and applies them to all eight folds, which reintroduces exactly the survivorship selection the as-of universe exists to remove. Its lead therefore mixes a real search-dimension effect with look-ahead, and this design cannot separate the two, so it is an upper bound rather than a result. Note also that the arm labelled '30 assets' realises 28 after the coverage filter. A clean test would choose the 30 names as of each fold's own decision date; until that is run, 49 is kept and this is carried as a limitation."
+    },
+    "A4 rebalancing assumption fair": {
+      "pass": true,
+      "rule": "no strategy gains more than 0.10 Sharpe from annual rebalancing versus buy-and-hold",
+      "measured": "widest premium spread 0.0063",
+      "why": "the rebalancing convention does not hand any one strategy an advantage"
+    }
+  },
+  "expected_failures": [
+    "A3 49-asset universe fine"
+  ],
+  "all_pass": false,
+  "all_pass_note": "all_pass is false by design while A3 is open. A3 is an expected failure: it records that a 30-asset arm outperforms, and that arm is contaminated by look-ahead, so the comparison is reported rather than acted on. See check_detail for the rule, the measurement and the reasoning on every check.",
+  "unexpected_failures": [],
+  "all_expected_checks_pass": true,
+  "a1_worst_shortfall_at_budget": 0.004230746028629231,
+  "a1_creep_after": 0.0023795950943367662,
+  "a1_creep_measured_from_generation": 2666,
+  "a2_hv_spread_across_seeds": 0.0015615314633258953,
+  "a2_pooling_gain_over_best_seed": 0.0011941057349929007,
+  "a2_mean_pairwise_igd": 0.005139299311190794,
+  "a3_delta_hv_30": 0.13984912721466292,
+  "a3_delta_hv_49": 0.18011268283414542,
+  "a3_knee_sharpe_30": 0.7570308706637368,
+  "a3_knee_sharpe_49": 0.4698180066995793,
+  "a3_reported_universe": 49,
+  "a3_decision": "keep 49; the 30-asset arm is a reported ablation, and R4 stands as not met at the reported universe size",
+  "a4_rebalancing_premium_sharpe": {
+    "1/N equal weight": 0.05246804613287259,
+    "NSGA-II knee": 0.05371149806808928,
+    "max-Sharpe, carbon cap": 0.047369405275260346
+  },
+  "a4_premium_spread": 0.006342092792828935,
+  "carbon_source": "BRSR firm-level Scope 1+2, 79 firms, FY2021-22..FY2024-25, as-of by publication date",
+  "results_are_reportable": true
+}

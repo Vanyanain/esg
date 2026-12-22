@@ -1,0 +1,12 @@
+{
+  "fetched_on": "2026-12-12",
+  "symbol": "^NSEI",
+  "source": "yfinance / Yahoo Finance, auto_adjust=True",
+  "note": "price index, aligned to the equity cache's calendar; not reconstructible from the 49 cached constituents",
+  "start": "2015-01-01",
+  "end": "2026-12-10",
+  "n_days": 2938,
+  "missing_vs_equity_calendar": 9,
+  "first_day": "2015-01-02",
+  "last_day": "2026-12-09"
+}

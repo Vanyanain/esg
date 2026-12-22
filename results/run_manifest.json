@@ -1,0 +1,205 @@
+{
+  "generated": "2026-12-15",
+  "phase": "1 - end-to-end prototype",
+  "carbon_source": "BRSR firm-level Scope 1+2, 79 firms, FY2021-22..FY2024-25, as-of by publication date",
+  "carbon_is_real": true,
+  "results_are_reportable": true,
+  "price_cache": {
+    "fetched_on": "2026-12-11",
+    "source": "yfinance / Yahoo Finance, auto_adjust=True",
+    "start": "2015-01-01",
+    "end": "2026-12-10",
+    "n_tickers": 79,
+    "n_days": 2947,
+    "first_day": "2015-01-01",
+    "last_day": "2026-12-09",
+    "dropped": [
+      "CAIRN.NS",
+      "HDFC.NS",
+      "IDFC.NS",
+      "LTIM.NS",
+      "TATAMOTORS.NS"
+    ],
+    "universe_basis": "as-of index membership (49 current + 30 historical names)",
+    "main": {
+      "fetched_on": "2026-12-10",
+      "source": "yfinance / Yahoo Finance, auto_adjust=True",
+      "start": "2015-01-01",
+      "end": "2026-12-10",
+      "n_tickers": 49,
+      "n_days": 2947,
+      "first_day": "2015-01-01",
+      "last_day": "2026-12-09",
+      "dropped": [
+        "TATAMOTORS.NS"
+      ]
+    },
+    "asof_extra": {
+      "fetched_on": "2026-12-11",
+      "source": "yfinance / Yahoo Finance, auto_adjust=True",
+      "purpose": "names required by the as-of universe that are absent from prices_nifty50.parquet; kept separate so Phase 1 results do not move",
+      "history_file": "data/nifty50_constituents_wikipedia.csv",
+      "aligned_to": "prices_nifty50.parquet index",
+      "start": "2015-01-01",
+      "end": "2026-12-10",
+      "n_requested": 34,
+      "n_tickers": 30,
+      "n_days": 2947,
+      "dropped": [
+        "CAIRN.NS",
+        "HDFC.NS",
+        "IDFC.NS",
+        "LTIM.NS"
+      ]
+    },
+    "n_tickers_combined": 79
+  },
+  "config": {
+    "start": "2015-01-01",
+    "min_coverage": 0.98,
+    "train_years": 3,
+    "test_years": 1,
+    "first_test_year": 2019,
+    "last_test_year": 2026,
+    "w_max": 0.1,
+    "turnover_cap": 0.5,
+    "risk_free": 0.065,
+    "trading_days": 252,
+    "cov_estimator": "ledoit_wolf",
+    "mu_estimator": "sample",
+    "pop_size": 200,
+    "n_gen": 2000,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "carbon_cap_fraction": 0.5,
+    "algorithm": "nsga2",
+    "ref_dirs_partitions": 18,
+    "hv_ideal_return": 0.6,
+    "hv_ref_return": -0.4,
+    "hv_ref_vol": 0.6
+  },
+  "universe_size": 79,
+  "folds": [
+    {
+      "fold": 1,
+      "test_year": 2019,
+      "train_start": "2016-01-01",
+      "train_end": "2018-12-31",
+      "test_start": "2019-01-01",
+      "test_end": "2019-12-31"
+    },
+    {
+      "fold": 2,
+      "test_year": 2020,
+      "train_start": "2017-01-01",
+      "train_end": "2019-12-31",
+      "test_start": "2020-01-01",
+      "test_end": "2020-12-31"
+    },
+    {
+      "fold": 3,
+      "test_year": 2021,
+      "train_start": "2018-01-01",
+      "train_end": "2020-12-31",
+      "test_start": "2021-01-01",
+      "test_end": "2021-12-31"
+    },
+    {
+      "fold": 4,
+      "test_year": 2022,
+      "train_start": "2019-01-01",
+      "train_end": "2021-12-31",
+      "test_start": "2022-01-01",
+      "test_end": "2022-12-31"
+    },
+    {
+      "fold": 5,
+      "test_year": 2023,
+      "train_start": "2020-01-01",
+      "train_end": "2022-12-31",
+      "test_start": "2023-01-01",
+      "test_end": "2023-12-31"
+    },
+    {
+      "fold": 6,
+      "test_year": 2024,
+      "train_start": "2021-01-01",
+      "train_end": "2023-12-31",
+      "test_start": "2024-01-01",
+      "test_end": "2024-12-31"
+    },
+    {
+      "fold": 7,
+      "test_year": 2025,
+      "train_start": "2022-01-01",
+      "train_end": "2024-12-31",
+      "test_start": "2025-01-01",
+      "test_end": "2025-12-31"
+    },
+    {
+      "fold": 8,
+      "test_year": 2026,
+      "train_start": "2023-01-01",
+      "train_end": "2025-12-31",
+      "test_start": "2026-01-01",
+      "test_end": "2026-12-31"
+    }
+  ],
+  "headline": {
+    "mean_delta_hv": 0.17893737241590063,
+    "mean_igd": 0.13504706261024335,
+    "exchange_rate_in_sample": 1.7103888519049242,
+    "exchange_rate_out_of_sample": 1.316469151748577,
+    "exchange_rate_paired": {
+      "folds": [
+        2020,
+        2023
+      ],
+      "in_sample": 1.055311067169829,
+      "out_of_sample": 1.316469151748577,
+      "error": 0.261158084578748
+    },
+    "exchange_rate_folds_fitted": {
+      "train": 6,
+      "test": 2,
+      "of": 8
+    },
+    "oos_sharpe": {
+      "1/N equal weight": 0.6981778698415295,
+      "NSGA-II knee": 0.5732255868577293,
+      "max-Sharpe, carbon cap": 0.57169598541592,
+      "NIFTY 50 index": 0.42124397613062153
+    },
+    "oos_carbon": {
+      "1/N equal weight": 129.34125924570046,
+      "NSGA-II knee": 25.08622708559169,
+      "max-Sharpe, carbon cap": 45.003675156262766,
+      "NIFTY 50 index": NaN
+    }
+  },
+  "biases_fixed_since_this_field_was_written": [
+    "survivorship: the universe is now the index as it stood on each fold's decision date, not today's constituent list",
+    "look-ahead on emissions: carbon is gated by publication date via CarbonPanel.asof, so no fold sees a filing that was not public",
+    "carbon intensity now varies by year, FY2021-22..FY2024-25"
+  ],
+  "known_limitations": [
+    "folds 2019-2022 predate the BRSR mandate, so their carbon is sector priors rather than measured",
+    "Scope 3 excluded, consistent with the reviewed literature",
+    "29 of 85 index-membership rows have no change inside the window, so their membership at the start of the window rests on the base constituent list",
+    "the index held 51 securities 2016-04-01..2017-09-29 on the admission of the Tata Motors DVR line; this universe carries 50 throughout",
+    "Adani Enterprises tags standalone revenue as the operating line, 2 firm-years",
+    "12 of 253 filled panel rows are UNRECONCILED, mostly FY2021-22"
+  ],
+  "versions": {
+    "python": "3.12.11",
+    "pymoo": "0.6.2",
+    "sklearn": "1.8.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3"
+  }
+}

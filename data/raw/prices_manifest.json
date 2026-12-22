@@ -1,0 +1,13 @@
+{
+  "fetched_on": "2026-12-10",
+  "source": "yfinance / Yahoo Finance, auto_adjust=True",
+  "start": "2015-01-01",
+  "end": "2026-12-10",
+  "n_tickers": 49,
+  "n_days": 2947,
+  "first_day": "2015-01-01",
+  "last_day": "2026-12-09",
+  "dropped": [
+    "TATAMOTORS.NS"
+  ]
+}

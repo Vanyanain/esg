@@ -1,0 +1,51 @@
+ticker,company,nse_sector,carbon_bucket
+RELIANCE.NS,Reliance Industries,Oil Gas & Consumable Fuels,oil_gas
+TCS.NS,Tata Consultancy Services,Information Technology,it
+HDFCBANK.NS,HDFC Bank,Financial Services,financials
+INFY.NS,Infosys,Information Technology,it
+ICICIBANK.NS,ICICI Bank,Financial Services,financials
+HINDUNILVR.NS,Hindustan Unilever,Fast Moving Consumer Goods,fmcg
+ITC.NS,ITC,Fast Moving Consumer Goods,fmcg
+SBIN.NS,State Bank of India,Financial Services,financials
+BHARTIARTL.NS,Bharti Airtel,Telecommunication,telecom
+KOTAKBANK.NS,Kotak Mahindra Bank,Financial Services,financials
+LT.NS,Larsen & Toubro,Construction,construction
+AXISBANK.NS,Axis Bank,Financial Services,financials
+ASIANPAINT.NS,Asian Paints,Consumer Durables,chemicals
+MARUTI.NS,Maruti Suzuki India,Automobile,auto
+BAJFINANCE.NS,Bajaj Finance,Financial Services,financials
+HCLTECH.NS,HCL Technologies,Information Technology,it
+SUNPHARMA.NS,Sun Pharmaceutical Industries,Healthcare,pharma
+TITAN.NS,Titan Company,Consumer Durables,consumer_durables
+ULTRACEMCO.NS,UltraTech Cement,Construction Materials,cement
+WIPRO.NS,Wipro,Information Technology,it
+NESTLEIND.NS,Nestle India,Fast Moving Consumer Goods,fmcg
+ONGC.NS,Oil & Natural Gas Corporation,Oil Gas & Consumable Fuels,oil_gas
+NTPC.NS,NTPC,Power,power
+POWERGRID.NS,Power Grid Corporation of India,Power,power
+M&M.NS,Mahindra & Mahindra,Automobile,auto
+TATAMOTORS.NS,Tata Motors,Automobile,auto
+TATASTEEL.NS,Tata Steel,Metals & Mining,metals
+JSWSTEEL.NS,JSW Steel,Metals & Mining,metals
+HINDALCO.NS,Hindalco Industries,Metals & Mining,metals
+COALINDIA.NS,Coal India,Oil Gas & Consumable Fuels,mining
+GRASIM.NS,Grasim Industries,Construction Materials,cement
+ADANIPORTS.NS,Adani Ports & SEZ,Services,logistics
+ADANIENT.NS,Adani Enterprises,Metals & Mining,metals
+BAJAJFINSV.NS,Bajaj Finserv,Financial Services,financials
+TECHM.NS,Tech Mahindra,Information Technology,it
+INDUSINDBK.NS,IndusInd Bank,Financial Services,financials
+DRREDDY.NS,Dr Reddys Laboratories,Healthcare,pharma
+CIPLA.NS,Cipla,Healthcare,pharma
+DIVISLAB.NS,Divis Laboratories,Healthcare,pharma
+BRITANNIA.NS,Britannia Industries,Fast Moving Consumer Goods,fmcg
+EICHERMOT.NS,Eicher Motors,Automobile,auto
+HEROMOTOCO.NS,Hero MotoCorp,Automobile,auto
+BAJAJ-AUTO.NS,Bajaj Auto,Automobile,auto
+APOLLOHOSP.NS,Apollo Hospitals Enterprise,Healthcare,healthcare_svc
+TATACONSUM.NS,Tata Consumer Products,Fast Moving Consumer Goods,fmcg
+SBILIFE.NS,SBI Life Insurance,Financial Services,financials
+HDFCLIFE.NS,HDFC Life Insurance,Financial Services,financials
+SHRIRAMFIN.NS,Shriram Finance,Financial Services,financials
+BPCL.NS,Bharat Petroleum,Oil Gas & Consumable Fuels,oil_gas
+UPL.NS,UPL,Chemicals,chemicals

@@ -1,0 +1,157 @@
+{
+  "design": "each arm chains its own knee; scores but does not decide",
+  "seeds": 3,
+  "folds": 8,
+  "n_gen": 2000,
+  "incumbent": "nsga2",
+  "margins": {
+    "delta_hv": 0.025,
+    "hv_train": 0.015,
+    "knee_sharpe": 0.1
+  },
+  "alpha": 0.05,
+  "min_folds_ahead": 6,
+  "max_runtime_ratio": 2.0,
+  "challengers": {
+    "nsga3": {
+      "challenger": "nsga3",
+      "switch": false,
+      "explanation": "no: chained design does not decide (see 9d); reported only",
+      "controlled": false,
+      "runtime_ratio": 1.4552654072997264,
+      "runtime_ok": true,
+      "cleared": [],
+      "regressions": [],
+      "criteria": {
+        "hv_train": {
+          "effect": -0.011623063310332624,
+          "se": 0.0073920282406568704,
+          "p_value": 0.15985942595299485,
+          "folds_ahead": 2,
+          "n_folds": 8,
+          "margin": 0.015,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect -0.0116 <= margin 0.015; p 0.160 >= 0.05; ahead on 2/8 < 6"
+        },
+        "delta_hv": {
+          "effect": -0.0023502216050949,
+          "se": 0.011464175217489622,
+          "p_value": 0.8434014397397648,
+          "folds_ahead": 5,
+          "n_folds": 8,
+          "margin": 0.025,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect -0.0024 <= margin 0.025; p 0.843 >= 0.05; ahead on 5/8 < 6"
+        },
+        "knee_sharpe": {
+          "effect": 0.03667595674203359,
+          "se": 0.05777981720686061,
+          "p_value": 0.5457680489179624,
+          "folds_ahead": 4,
+          "n_folds": 8,
+          "margin": 0.1,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect +0.0367 <= margin 0.100; p 0.546 >= 0.05; ahead on 4/8 < 6"
+        }
+      },
+      "notes": []
+    },
+    "smsemoa": {
+      "challenger": "smsemoa",
+      "switch": false,
+      "explanation": "no: chained design does not decide (see 9d); reported only",
+      "controlled": false,
+      "runtime_ratio": 0.9184305255082049,
+      "runtime_ok": true,
+      "cleared": [],
+      "regressions": [],
+      "criteria": {
+        "hv_train": {
+          "effect": 0.01095270024682074,
+          "se": 0.004633548277388153,
+          "p_value": 0.05006194960141347,
+          "folds_ahead": 7,
+          "n_folds": 8,
+          "margin": 0.015,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect +0.0110 <= margin 0.015; p 0.050 >= 0.05"
+        },
+        "delta_hv": {
+          "effect": 0.002413754622569188,
+          "se": 0.007677049919606725,
+          "p_value": 0.7623721438198009,
+          "folds_ahead": 5,
+          "n_folds": 8,
+          "margin": 0.025,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect +0.0024 <= margin 0.025; p 0.762 >= 0.05; ahead on 5/8 < 6"
+        },
+        "knee_sharpe": {
+          "effect": 0.0798422178030886,
+          "se": 0.04949230106823005,
+          "p_value": 0.15073040299836177,
+          "folds_ahead": 6,
+          "n_folds": 8,
+          "margin": 0.1,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect +0.0798 <= margin 0.100; p 0.151 >= 0.05"
+        }
+      },
+      "notes": []
+    },
+    "spea2": {
+      "challenger": "spea2",
+      "switch": false,
+      "explanation": "no: chained design does not decide (see 9d); reported only",
+      "controlled": false,
+      "runtime_ratio": 5.437992735627882,
+      "runtime_ok": false,
+      "cleared": [],
+      "regressions": [],
+      "criteria": {
+        "hv_train": {
+          "effect": 0.005948899621778275,
+          "se": 0.0055746386564396256,
+          "p_value": 0.3213254731439988,
+          "folds_ahead": 3,
+          "n_folds": 8,
+          "margin": 0.015,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect +0.0059 <= margin 0.015; p 0.321 >= 0.05; ahead on 3/8 < 6"
+        },
+        "delta_hv": {
+          "effect": 0.008233207955762599,
+          "se": 0.008278924362724992,
+          "p_value": 0.3531159113933265,
+          "folds_ahead": 5,
+          "n_folds": 8,
+          "margin": 0.025,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect +0.0082 <= margin 0.025; p 0.353 >= 0.05; ahead on 5/8 < 6"
+        },
+        "knee_sharpe": {
+          "effect": 0.11133698352668145,
+          "se": 0.0596066804893328,
+          "p_value": 0.10400406499960681,
+          "folds_ahead": 6,
+          "n_folds": 8,
+          "margin": 0.1,
+          "beats": false,
+          "regresses": false,
+          "reason": "p 0.104 >= 0.05"
+        }
+      },
+      "notes": []
+    }
+  },
+  "switch": null,
+  "carbon_source": "BRSR firm-level Scope 1+2, 79 firms, FY2021-22..FY2024-25, as-of by publication date"
+}

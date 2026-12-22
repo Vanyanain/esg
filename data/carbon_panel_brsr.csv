@@ -1,0 +1,337 @@
+ticker,fiscal_year,fy_end,scope1_tco2e,scope2_tco2e,revenue_cr,intensity_tco2e_per_cr_revenue,revenue_tag,intensity_scale,intensity_filed,published_on,scope2_basis,consolidation,source_url,source_page,extraction_method,notes
+ACC.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+ACC.NS,2022-23,2023-03-31,17467685.0,654793.0,21767.0,832.5666375706345,Turnover,,,2023-08-24,,,,,parsed,"NSE BRSR XBRL; filing did not tag an intensity, so this row is UNRECONCILED - scope1+scope2 and revenue taken as filed"
+ACC.NS,2023-24,2024-03-31,,,,,,,,,,,,,,
+ACC.NS,2024-25,2025-03-31,13488976.0,625212.0,20594.0,685.3543750606973,RevenueFromOperations,per_rupee,685.3539999999999,2025-06-13,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+ADANIENT.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+ADANIENT.NS,2022-23,2023-03-31,,,,,,,,,,,,,,
+ADANIENT.NS,2023-24,2024-03-31,790770.0,298876.0,27644.0,39.41708869917523,TotalRevenueOfTheCompany,per_crore,39.0,2024-05-29,,,,,parsed,NSE BRSR XBRL; TotalRevenueOfTheCompany reconciled against the filed figure
+ADANIENT.NS,2024-25,2025-03-31,1255719.0,419927.0,41308.0,40.56468480681709,RevenueFromOperations,per_rupee,40.565,2025-06-18,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+ADANIPORTS.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+ADANIPORTS.NS,2022-23,2023-03-31,121102.0,261951.0,22404.62,17.09705408973685,TotalRevenueOfTheCompany,,17.1,2023-07-17,,,,,parsed,"NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover  ||  denominator resolved by anchoring 14 Dec 2026: TotalRevenueOfTheCompany read as rupees = 22,405 cr (was 20,852 from Turnover), against this firm's rupee-filed anchor of 30,297 cr"
+ADANIPORTS.NS,2023-24,2024-03-31,126197.0,343428.0,26710.56,17.581997532062225,RevenueFromOperations,per_crore,16.64,2024-05-28,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+ADANIPORTS.NS,2024-25,2025-03-31,150398.25,323098.43,30475.33,15.537048491353495,RevenueFromOperations,per_rupee,15.537,2025-06-18,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+AMBUJACEM.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+AMBUJACEM.NS,2022-23,2023-03-31,20000839.0,715005.0,16060.0,1289.9031133250312,RevenueFromOperations,,1289.9029999999998,2023-08-24,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+AMBUJACEM.NS,2023-24,2024-03-31,15286295.0,589017.0,17919.0,885.9485462358391,RevenueFromOperations,per_rupee,885.949,2024-06-01,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+AMBUJACEM.NS,2024-25,2025-03-31,14756978.0,485448.0,18857.0,808.3165933075251,RevenueFromOperations,per_rupee,808.3169999999999,2025-06-13,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+APOLLOHOSP.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+APOLLOHOSP.NS,2022-23,2023-03-31,8033.0,150386.0,16612.5,9.536132430398796,Turnover,per_million,9.5,2023-08-24,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+APOLLOHOSP.NS,2023-24,2024-03-31,731918.85,102389.03,19165.5,43.53175654170254,RevenueFromOperations,per_rupee,43.532,2024-08-29,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+APOLLOHOSP.NS,2024-25,2025-03-31,13065.0,112024.3,21994.3,5.687350813619893,RevenueFromOperations,per_rupee,5.686999999999999,2025-08-07,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+ASIANPAINT.NS,2021-22,2022-03-31,12407.0,36340.0,25188.505404573,1.935287513770068,Turnover,per_crore,1.94,2022-08-12,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+ASIANPAINT.NS,2022-23,2023-03-31,74419.0,28974.0,35668.136449132,2.8987497047246524,Turnover,per_crore,2.9,2023-06-03,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+ASIANPAINT.NS,2023-24,2024-03-31,72794.0,44357.0,30850.12,3.797424450861131,TotalRevenueOfTheCompany,per_crore,3.8,2024-05-31,,,,,parsed,NSE BRSR XBRL; TotalRevenueOfTheCompany reconciled against the filed figure
+ASIANPAINT.NS,2024-25,2025-03-31,87435.0,52727.0,29552.65,4.742789563710868,RevenueFromOperations,per_rupee,4.743,2025-06-24,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+AUROPHARMA.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+AUROPHARMA.NS,2022-23,2023-03-31,447207.0,494264.0,24855.3742236,37.8779652050493,Turnover,,37.878,2023-08-11,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+AUROPHARMA.NS,2023-24,2024-03-31,414356.0,553115.0,29001.8680172,33.35892017114989,RevenueFromOperations,per_rupee,33.359,2024-08-05,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+AUROPHARMA.NS,2024-25,2025-03-31,750616.0,474772.0,31723.73,38.62685756057059,RevenueFromOperations,per_rupee,38.627,2025-08-14,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+AXISBANK.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+AXISBANK.NS,2022-23,2023-03-31,7436.11,201192.57,101664.64,2.0521262850092223,Turnover,,2.1,2023-08-02,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover
+AXISBANK.NS,2023-24,2024-03-31,15794.57,149684.74,131810.587876,1.2554326072475577,RevenueFromOperations,per_rupee,1.255,2024-07-02,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+AXISBANK.NS,2024-25,2025-03-31,11347.36,128997.62,144612.9,0.9704872801803988,RevenueFromOperations,per_rupee,9.705,2025-06-27,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BAJAJ-AUTO.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+BAJAJ-AUTO.NS,2022-23,2023-03-31,8667.0,72002.0,37609.0,2.1449387114786354,Turnover,,2.0,2023-07-04,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover
+BAJAJ-AUTO.NS,2023-24,2024-03-31,22567.0,70110.0,44685.23,2.0739962622996457,RevenueFromOperations,per_rupee,2.0,2024-06-21,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BAJAJ-AUTO.NS,2024-25,2025-03-31,23385.0,70779.0,50010.31,1.88289174772162,RevenueFromOperations,per_rupee,1.883,2025-07-12,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BAJAJFINSV.NS,2021-22,2022-03-31,12585.24,26833.47,68406.08,0.5762457079838517,Turnover,per_crore,0.58,2022-08-16,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+BAJAJFINSV.NS,2022-23,2023-03-31,14843.0,36793.0,82071.24,0.6291607145207018,Turnover,,0.629,2023-07-10,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+BAJAJFINSV.NS,2023-24,2024-03-31,6057.0,42089.0,110383.0,0.436172236666878,RevenueFromOperations,per_rupee,0.436,2024-06-28,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BAJAJFINSV.NS,2024-25,2025-03-31,8966.0,49491.0,133822.12,0.4368261390568316,RevenueFromOperations,per_rupee,0.437,2025-07-03,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BAJFINANCE.NS,2021-22,2022-03-31,8342.4,18616.12,31640.381679009,0.8520289127196254,Turnover,per_crore,0.85,2022-08-16,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+BAJFINANCE.NS,2022-23,2023-03-31,11648.51,24629.48,41405.691457795,0.8761595018157904,Turnover,per_crore,0.88,2023-07-05,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+BAJFINANCE.NS,2023-24,2024-03-31,4784.59,28908.06,54982.50606293399,0.6127885469868319,RevenueFromOperations,per_rupee,0.613,2024-06-27,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BAJFINANCE.NS,2024-25,2025-03-31,6169.13,35483.1,69724.78409169799,0.5973805518740853,RevenueFromOperations,per_rupee,0.597,2025-07-02,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BANKBARODA.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+BANKBARODA.NS,2022-23,2023-03-31,5604.4,148354.58,92028.38,1.6729511048656944,RevenueFromOperations,per_rupee,1540000.0,2023-06-14,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BANKBARODA.NS,2023-24,2024-03-31,5370.45,216689.82,112697.06,1.9704175956320424,RevenueFromOperations,per_rupee,1.97,2024-06-11,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BANKBARODA.NS,2024-25,2025-03-31,1806.97,170244.33,138088.97,1.245945277164425,Turnover,per_rupee,0.1399999999999999,2025-05-29,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+BEL.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+BEL.NS,2022-23,2023-03-31,2696.4,20871.03,17646.2,1.3355526968979157,RevenueFromOperations,per_crore,1.36,2023-08-10,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BEL.NS,2023-24,2024-03-31,8930.7,25572.5,20169.39,1.710671468001759,RevenueFromOperations,per_crore,1.710671468,2024-08-05,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BEL.NS,2024-25,2025-03-31,9204.38,17926.0,23658.01,1.1467735451967431,RevenueFromOperations,per_crore,1.1467735452,2025-08-06,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BHARTIARTL.NS,2021-22,2022-03-31,49215.99,978671.91,70641.9252241,14.55067789756852,Turnover,,12.1,2022-08-16,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover
+BHARTIARTL.NS,2022-23,2023-03-31,31259.0,472309.0,84720.1,5.9439023325043285,Turnover,per_million,5.8999999999999995,2023-08-03,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+BHARTIARTL.NS,2023-24,2024-03-31,21721.08,470775.07,94119.8403373,5.2326496542602206,RevenueFromOperations,per_rupee,5.2330000000000005,2024-07-30,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BHARTIARTL.NS,2024-25,2025-03-31,23218.0,490367.0,108943.8519731,4.7142173761839485,RevenueFromOperations,per_rupee,4.714,2025-07-16,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BHEL.NS,2021-22,2022-03-31,126295.0,198339.0,20153.0,16.10847020294745,Turnover,per_million,16.1,2022-09-06,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+BHEL.NS,2022-23,2023-03-31,115744.0,233385.0,23364.94,14.942430838683944,RevenueFromOperations,per_million,15.8,2023-07-31,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BHEL.NS,2023-24,2024-03-31,111681.13,174844.57,23892.78,11.992145744446647,RevenueFromOperations,per_rupee,11.992,2024-07-29,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BHEL.NS,2024-25,2025-03-31,135975.14,161227.44,28339.48,10.487227712011654,RevenueFromOperations,per_rupee,10.487,2025-07-26,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BOSCHLTD.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+BOSCHLTD.NS,2022-23,2023-03-31,,,,,,,,,,,,,,
+BOSCHLTD.NS,2023-24,2024-03-31,7480.04,0.0,16727.1833019,0.4471786950018274,RevenueFromOperations,per_rupee,0.447,2024-07-10,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BOSCHLTD.NS,2024-25,2025-03-31,8455.06,0.0,18087.498144869,0.4674532614892625,RevenueFromOperations,per_rupee,0.467,2025-07-08,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BPCL.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+BPCL.NS,2022-23,2023-03-31,10130000.0,790000.0,532104.86,20.522270741898502,Turnover,,20.47,2023-08-03,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; numerator rescaled by 1e+06 against firm reconciled rows (reference 21.2); denominator Turnover
+BPCL.NS,2023-24,2024-03-31,9714855.73,815617.2,506911.0,20.773810254660088,RevenueFromOperations,per_rupee,20.773999999999997,2024-08-08,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BPCL.NS,2024-25,2025-03-31,9935959.52,857339.13,500371.25,21.570581143500952,RevenueFromOperations,per_rupee,21.571,2025-07-31,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BRITANNIA.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+BRITANNIA.NS,2022-23,2023-03-31,75813.0,50257.0,15618.4186808,8.071879911567494,RevenueFromOperations,per_crore,7.89,2023-08-03,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BRITANNIA.NS,2023-24,2024-03-31,93583.0,66405.0,16186.0869135,9.88429141984664,RevenueFromOperations,per_rupee,9.884,2024-07-19,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BRITANNIA.NS,2024-25,2025-03-31,105325.0,82969.0,17295.923907044,10.886611262397766,RevenueFromOperations,per_rupee,10.887,2025-07-20,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BSE.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+BSE.NS,2022-23,2023-03-31,,,,,,,,,,,,,,
+BSE.NS,2023-24,2024-03-31,124.27,13207.8,1020.98,13.05811083468824,RevenueFromOperations,per_rupee,13.058,2024-06-20,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+BSE.NS,2024-25,2025-03-31,77.49,19097.37,2606.43,7.356752339406776,RevenueFromOperations,per_rupee,7.357,2025-07-24,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+CAIRN.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+CAIRN.NS,2022-23,2023-03-31,,,,,,,,,,,,,,
+CAIRN.NS,2023-24,2024-03-31,,,,,,,,,,,,,,
+CAIRN.NS,2024-25,2025-03-31,,,,,,,,,,,,,,
+CIPLA.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+CIPLA.NS,2022-23,2023-03-31,340792.0,189900.0,22753.120547268,23.32392160879757,RevenueFromOperations,,1.0,2023-07-18,,,,,parsed,"NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover  ||  denominator resolved by anchoring 14 Dec 2026: RevenueFromOperations read as rupees = 22,753 cr (was 15,962 from Turnover), against this firm's rupee-filed anchor of 24,264 cr"
+CIPLA.NS,2023-24,2024-03-31,735080.0,207238.0,25774.085121989003,36.560676956718325,RevenueFromOperations,per_rupee,36.561,2024-07-26,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+CIPLA.NS,2024-25,2025-03-31,778218.0,129087.0,27547.619447843,32.93587679029168,RevenueFromOperations,per_rupee,32.936,2025-06-19,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+COALINDIA.NS,2021-22,2022-03-31,1162727.0,3845529.0,152667.14,32.80506859563885,Turnover,,,2022-09-27,,,,,parsed,"NSE BRSR XBRL; filing did not tag an intensity, so this row is UNRECONCILED - scope1+scope2 and revenue taken as filed"
+COALINDIA.NS,2022-23,2023-03-31,24006330.0,7495920.0,138251.91,227.8612281016588,RevenueFromOperations,per_crore,168.05,2023-08-11,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+COALINDIA.NS,2023-24,2024-03-31,26424706.0,8241497.0,142323.98,243.5724675490385,RevenueFromOperations,per_rupee,243.572,2024-07-27,,consolidated,,,parsed,"DENOMINATOR MISMATCH: Section A Q24(ii) turnover is 193,907.1 cr, but the filed intensity reconciles against RevenueFromOperations 142,324 cr (gross incl. statutory levies vs net). Scope 1 and 2 verified exact.  ||  NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure  ||  NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure  ||  NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure"
+COALINDIA.NS,2024-25,2025-03-31,26676819.21,8319234.08,143368.92,244.097906924318,RevenueFromOperations,per_rupee,2440.9790000000003,2025-08-04,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+DIVISLAB.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+DIVISLAB.NS,2022-23,2023-03-31,380676.0,373141.0,7625.30579,98.85728136812202,RevenueFromOperations,per_crore,0.94,2023-08-11,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+DIVISLAB.NS,2023-24,2024-03-31,363246.0,325972.0,7664.8307668,89.9195325988577,RevenueFromOperations,per_rupee,89.92,2024-07-15,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+DIVISLAB.NS,2024-25,2025-03-31,339941.0,357810.0,9198.0815933,75.85831816367565,RevenueFromOperations,per_rupee,75.858,2025-07-14,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+DLF.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+DLF.NS,2022-23,2023-03-31,20440.28,328646.33,5694.8329514,61.29883228869455,RevenueFromOperations,,61.29900000000001,2023-07-13,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+DLF.NS,2023-24,2024-03-31,28539.9,328476.35,6426.9968091,55.54946744247638,RevenueFromOperations,per_rupee,55.549,2024-07-16,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+DLF.NS,2024-25,2025-03-31,22343.18,152168.43,7993.6613539,21.831248820023895,RevenueFromOperations,per_rupee,21.831,2025-07-13,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+DRREDDY.NS,2021-22,2022-03-31,302466.0,166247.0,14405.2,32.537764140726956,Turnover,,22.0,2022-08-16,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover
+DRREDDY.NS,2022-23,2023-03-31,214257.0,137627.0,24669.7,14.263813504015046,RevenueFromOperations,,1.4,2023-09-01,,,,,parsed,"NSE BRSR XBRL; recovered 13 Dec 2026; revenue unit corrected by /10: 169,625 -> 16,962 cr, millions; denominator Turnover  ||  denominator resolved by anchoring 14 Dec 2026: RevenueFromOperations read as millions = 24,670 cr (was 16,962 from Turnover), against this firm's rupee-filed anchor of 24,119 cr"
+DRREDDY.NS,2023-24,2024-03-31,189530.0,114655.0,28011.1,10.859445005729873,RevenueFromOperations,per_crore,1.0859445006,2024-07-12,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+DRREDDY.NS,2024-25,2025-03-31,142772.0,94690.0,32643.9,7.274314649903963,RevenueFromOperations,per_crore,0.727431465,2025-06-30,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+EICHERMOT.NS,2021-22,2022-03-31,9381.0,49569.0,10122.86,5.8234530557569695,Turnover,per_crore,5.8,2022-08-27,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+EICHERMOT.NS,2022-23,2023-03-31,11510.0,55945.0,14066.64,4.79538823770282,Turnover,,4.5,2023-07-31,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover
+EICHERMOT.NS,2023-24,2024-03-31,14516.0,44006.0,16078.16,3.639844360299935,RevenueFromOperations,per_crore,3.6398443603,2024-07-30,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+EICHERMOT.NS,2024-25,2025-03-31,17446.14,12071.19,18451.46,1.5997286935559574,RevenueFromOperations,per_crore,1.5997286936,2025-07-28,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+ETERNAL.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+ETERNAL.NS,2022-23,2023-03-31,,,,,,,,,,,,,,
+ETERNAL.NS,2023-24,2024-03-31,7010.0,81970.0,6622.0,13.437028088190878,RevenueFromOperations,,0.013,2025-07-24,,,,,parsed,"NSE BRSR XBRL; denominator FORCED to RevenueFromOperations. The firm filed an intensity of 0.013, implying it divided by a different revenue figure; this panel uses 13.44 for cross-firm comparability"
+ETERNAL.NS,2024-25,2025-03-31,57270.0,90420.0,8617.0,17.13937565277939,RevenueFromOperations,per_rupee,0.0169999999999999,2025-07-24,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+GAIL.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+GAIL.NS,2022-23,2023-03-31,,,,,,,,,,,,,,
+GAIL.NS,2023-24,2024-03-31,3467989.0,386108.0,130284.0,29.582274108869857,RevenueFromOperations,per_crore,29.5822741089,2024-08-01,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+GAIL.NS,2024-25,2025-03-31,3433115.0,430242.0,137288.0,28.14052939805373,RevenueFromOperations,per_crore,28.1405293981,2025-08-07,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+GRASIM.NS,2021-22,2022-03-31,4570000.0,1390000.0,20856.84,285.75757401408845,Turnover,,285.98,2022-08-18,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; numerator rescaled by 1e+06 against firm reconciled rows (reference 226); denominator Turnover
+GRASIM.NS,2022-23,2023-03-31,4720000.0,1620000.0,26839.7091235,236.2171650529885,Turnover,,236.2,2023-07-24,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; numerator rescaled by 1e+06 against firm reconciled rows (reference 226); denominator Turnover
+GRASIM.NS,2023-24,2024-03-31,5306823.57,1189938.29,25847.332581092,251.35134697622732,RevenueFromOperations,per_rupee,251.351,2024-07-19,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+GRASIM.NS,2024-25,2025-03-31,5112096.87,1223512.84,31563.2319949,200.72753357525968,RevenueFromOperations,per_rupee,200.728,2025-07-21,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+HCLTECH.NS,2021-22,2022-03-31,19503.0,136338.0,85651.0,1.8194883889271578,Turnover,per_million,1.7999999999999998,2022-08-16,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+HCLTECH.NS,2022-23,2023-03-31,15878.0,157865.0,101456.0,1.712496057404195,RevenueFromOperations,,1.7000000000000002,2023-08-02,,,,,parsed,"NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover  ||  denominator resolved by anchoring 14 Dec 2026: RevenueFromOperations read as millions = 101,456 cr (was 46,276 from Turnover), against this firm's rupee-filed anchor of 82,586 cr"
+HCLTECH.NS,2023-24,2024-03-31,12507.61,154918.0,109913.0,1.5232557568258531,RevenueFromOperations,per_crore,0.1523255757,2024-07-23,,,,,parsed,"QUARANTINED 13 Dec 2026: revenue 1,099,130 cr is 10x HCL Technologies' reported 109,913 cr for FY2023-24.  ||  NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure"
+HCLTECH.NS,2024-25,2025-03-31,12900.5,109074.02,117055.0,1.0420274230062792,RevenueFromOperations,per_crore,0.1042027423,2025-08-02,,,,,parsed,"QUARANTINED 13 Dec 2026: revenue 1,170,550 cr is 10x HCL Technologies' reported 117,055 cr for FY2024-25.  ||  NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure"
+HDFC.NS,2021-22,2022-03-31,3086.46,12142.57,47990.0,0.3173375703271515,Turnover,per_crore,0.317,2022-08-10,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+HDFC.NS,2022-23,2023-03-31,,,,,,,,,,,,,,
+HDFC.NS,2023-24,2024-03-31,,,,,,,,,,,,,,
+HDFC.NS,2024-25,2025-03-31,,,,,,,,,,,,,,
+HDFCBANK.NS,2021-22,2022-03-31,20876.97,287667.0,157263.01,1.9619614936786467,Turnover,per_million,2.0,2022-08-12,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+HDFCBANK.NS,2022-23,2023-03-31,29828.77,306840.44,192800.38,1.746206153743058,Turnover,,1.7000000000000002,2023-07-19,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover
+HDFCBANK.NS,2023-24,2024-03-31,84180.48,501899.03,307383.23,1.9066736659641452,RevenueFromOperations,per_rupee,1.907,2024-07-18,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+HDFCBANK.NS,2024-25,2025-03-31,77999.5,284877.91,345992.51,1.0488013454395295,RevenueFromOperations,per_rupee,1.0490000000000002,2025-07-14,,standalone,,,parsed,verified against filing PDF  ||  NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure  ||  NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure  ||  NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+HDFCLIFE.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+HDFCLIFE.NS,2022-23,2023-03-31,877.54,11161.79,53054.5,0.2269238236153389,RevenueFromOperations,,0.2,2023-09-11,,,,,parsed,"NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover  ||  denominator resolved by anchoring 14 Dec 2026: RevenueFromOperations read as rupees = 53,054 cr (was 57,533 from Turnover), against this firm's rupee-filed anchor of 67,061 cr"
+HDFCLIFE.NS,2023-24,2024-03-31,161.83,10769.8,63076.5,0.1733074916965906,RevenueFromOperations,per_rupee,0.173,2024-09-05,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+HDFCLIFE.NS,2024-25,2025-03-31,226.9,11870.3,71044.9,0.1702754173768982,RevenueFromOperations,per_rupee,0.17,2025-07-07,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+HEROMOTOCO.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+HEROMOTOCO.NS,2022-23,2023-03-31,19867.0,82484.0,33805.6503383,3.027629966462789,Turnover,,3.028,2023-07-17,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+HEROMOTOCO.NS,2023-24,2024-03-31,21375.0,82224.0,37455.72,2.76590598178329,RevenueFromOperations,per_rupee,2.7659999999999996,2024-07-19,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+HEROMOTOCO.NS,2024-25,2025-03-31,19938.0,70547.0,40756.37,2.2201437468547858,RevenueFromOperations,per_rupee,2.22,2025-07-12,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+HINDALCO.NS,2021-22,2022-03-31,27972095.85,1493339.65,195059.0,151.0590923771782,Turnover,,,2022-11-14,,,,,parsed,"NSE BRSR XBRL; filing did not tag an intensity, so this row is UNRECONCILED - scope1+scope2 and revenue taken as filed"
+HINDALCO.NS,2022-23,2023-03-31,26860000.0,700000.0,76878.0,358.49007518405784,Turnover,,358.49,2023-07-28,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; numerator rescaled by 1e+06 against firm reconciled rows (reference 292); denominator Turnover
+HINDALCO.NS,2023-24,2024-03-31,25280000.0,440000.0,83008.5713642,309.8475202898449,RevenueFromOperations,per_rupee,309.848,2024-07-29,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+HINDALCO.NS,2024-25,2025-03-31,25200000.0,410000.0,93291.1376275,274.51696539769483,RevenueFromOperations,per_rupee,274.517,2025-07-28,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+HINDPETRO.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+HINDPETRO.NS,2022-23,2023-03-31,4304201.0,776480.0,464683.79,10.933630803002618,Turnover,per_crore,10.94,2023-08-23,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+HINDPETRO.NS,2023-24,2024-03-31,4717522.0,1059353.0,459815.32,12.56346787227533,RevenueFromOperations,per_rupee,12.563,2024-07-27,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+HINDPETRO.NS,2024-25,2025-03-31,5513044.0,1199251.0,464246.96,14.458457627810851,RevenueFromOperations,per_rupee,14.458,2025-07-28,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+HINDUNILVR.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+HINDUNILVR.NS,2022-23,2023-03-31,20165.0,0.0,59143.6216871,0.3409496987973303,Turnover,per_crore,0.34,2023-07-25,,standalone,,,parsed,verified against filing PDF; scope2=0 confirmed  ||  NSE BRSR XBRL; Turnover reconciled against the filed figure  ||  NSE BRSR XBRL; Turnover reconciled against the filed figure  ||  NSE BRSR XBRL; Turnover reconciled against the filed figure
+HINDUNILVR.NS,2023-24,2024-03-31,14622.0,96.0,60353.0,0.2438652593905854,RevenueFromOperations,per_crore,0.2438652594,2024-06-27,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+HINDUNILVR.NS,2024-25,2025-03-31,8944.0,0.0,61517.0,0.1453907050083716,RevenueFromOperations,per_crore,0.145390705,2025-07-18,,,,,parsed,"QUARANTINED 13 Dec 2026: intensity is beyond 100x this firm's sector prior, which at this width means a unit error rather than a firm that is unusually clean or dirty. Re-extract before using."
+ICICIBANK.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+ICICIBANK.NS,2022-23,2023-03-31,23815.21,125950.45,124007.925007146,1.20771039424593,RevenueFromOperations,,1.208,2023-08-02,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+ICICIBANK.NS,2023-24,2024-03-31,25085.2,101164.93,159766.2419,0.7902178113385291,RevenueFromOperations,per_rupee,0.79,2024-08-05,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+ICICIBANK.NS,2024-25,2025-03-31,26337.16,120039.73,191727.5317249,0.76346307013449,RevenueFromOperations,per_rupee,0.763,2025-08-05,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+IDEA.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+IDEA.NS,2022-23,2023-03-31,,,,,,,,,,,,,,
+IDEA.NS,2023-24,2024-03-31,9314.96,340209.3,42321.1565453,8.258854164958226,RevenueFromOperations,per_rupee,8.259,2024-08-05,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+IDEA.NS,2024-25,2025-03-31,8537.88,336218.27,43157.2244213,7.988376329174858,RevenueFromOperations,per_rupee,7.988,2025-08-01,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+IDFC.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+IDFC.NS,2022-23,2023-03-31,,,,,Turnover,,,,,,,,parsed,"QUARANTINED 13 Dec 2026: intensity is beyond 100x this firm's sector prior, which at this width means a unit error rather than a firm that is unusually clean or dirty. Re-extract before using."
+IDFC.NS,2023-24,2024-03-31,,,,,,,,,,,,,,
+IDFC.NS,2024-25,2025-03-31,,,,,,,,,,,,,,
+INDIGO.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+INDIGO.NS,2022-23,2023-03-31,6789520.0,4445.0,54446.5,124.78240107261256,Turnover,,124.783,2023-08-28,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+INDIGO.NS,2023-24,2024-03-31,8414458.31,12427.97,68904.342,122.29833469710806,RevenueFromOperations,per_rupee,122.298,2024-08-02,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+INDIGO.NS,2024-25,2025-03-31,9706392.55,10990.77,80803.0,120.26017994381397,RevenueFromOperations,per_rupee,120.26,2025-07-26,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+INDUSINDBK.NS,2021-22,2022-03-31,9017.0,58897.0,35558.408778,1.9099279842358532,Turnover,,3.032,2022-09-02,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover
+INDUSINDBK.NS,2022-23,2023-03-31,19074.0,53348.0,25765.0,2.8108674558509605,Turnover,per_crore,2.8,2023-08-02,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+INDUSINDBK.NS,2023-24,2024-03-31,16977.0,48515.0,30011.69,2.1822163297035257,RevenueFromOperations,per_rupee,2.182,2024-08-05,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+INDUSINDBK.NS,2024-25,2025-03-31,20424.64,66311.97,26721.75,3.2459180255784146,RevenueFromOperations,per_rupee,3.246,2025-08-08,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+INDUSTOWER.NS,2021-22,2022-03-31,835934.0,6048675.0,27708.1800179,248.4684665522028,Turnover,per_million,248.4,2022-08-16,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+INDUSTOWER.NS,2022-23,2023-03-31,802509.0,5567995.0,28381.7445434,224.45780210087267,Turnover,,224.458,2023-08-10,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+INDUSTOWER.NS,2023-24,2024-03-31,724118.7,6220834.0,28600.5795555,242.82559332488975,RevenueFromOperations,per_rupee,242.826,2024-08-23,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+INDUSTOWER.NS,2024-25,2025-03-31,691756.0,6727950.0,30122.7800391,246.31544599698523,RevenueFromOperations,per_rupee,246.315,2025-08-08,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+INFY.NS,2021-22,2022-03-31,8965.0,51717.0,121641.0,0.4988614036385758,Turnover,per_crore,0.5,2022-08-29,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+INFY.NS,2022-23,2023-03-31,8593.0,62352.0,146766.977527772,0.4833853036632537,RevenueFromOperations,,0.48,2023-07-12,,,,,parsed,"NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover  ||  denominator resolved by anchoring 14 Dec 2026: RevenueFromOperations read as rupees = 146,767 cr (was 124,014 from Turnover), against this firm's rupee-filed anchor of 153,670 cr"
+INFY.NS,2023-24,2024-03-31,7150.0,55881.0,153670.49054273602,0.4101698366250153,RevenueFromOperations,per_rupee,0.41,2024-06-06,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+INFY.NS,2024-25,2025-03-31,8745.0,38586.0,162989.649114318,0.2903926737507293,RevenueFromOperations,per_rupee,0.29,2025-07-03,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+IOC.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+IOC.NS,2022-23,2023-03-31,,,,,,,,,,,,,,
+IOC.NS,2023-24,2024-03-31,22000000.0,760000.0,871126.2,26.12709846173838,RevenueFromOperations,,26.270999999999997,2024-07-18,,,,,parsed,NSE BRSR XBRL; denominator forced to RevenueFromOperations; the filing tagged no usable intensity to reconcile against
+IOC.NS,2024-25,2025-03-31,21240000.0,1290000.0,845513.0,26.646544760399895,RevenueFromOperations,per_rupee,26.647,2025-08-07,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+ITC.NS,2021-22,2022-03-31,1258000.0,193000.0,59101.0872151,24.551155797169116,Turnover,,,2022-08-16,,,,,parsed,"NSE BRSR XBRL; filing did not tag an intensity, so this row is UNRECONCILED - scope1+scope2 and revenue taken as filed"
+ITC.NS,2022-23,2023-03-31,1355000.0,241000.0,70212.5984251,22.730963328505055,RevenueFromOperations,,0.023,2023-07-11,,,,,parsed,"NSE BRSR XBRL; recovered 13 Dec 2026; numerator rescaled by 1000 against sector prior (reference 22); denominator Turnover  ||  denominator resolved by anchoring 14 Dec 2026: RevenueFromOperations read as rupees = 70,213 cr (was 69,481 from Turnover), against this firm's rupee-filed anchor of 70,213 cr"
+ITC.NS,2023-24,2024-03-31,1141000.0,231000.0,70152.4064171,19.557418912226623,RevenueFromOperations,,0.02,2024-06-28,,,,,parsed,"NSE BRSR XBRL; denominator FORCED to RevenueFromOperations. The firm filed an intensity of 0.02, implying it divided by a different revenue figure; this panel uses 19.56 for cross-firm comparability"
+ITC.NS,2024-25,2025-03-31,1101000.0,153000.0,74325.648415,16.87169943003046,RevenueFromOperations,per_rupee,0.0169999999999999,2025-06-27,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+JINDALSTEL.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+JINDALSTEL.NS,2022-23,2023-03-31,17360000.0,1390000.0,51180.079513555,366.35347537969494,Turnover,,366.353,2023-09-11,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+JINDALSTEL.NS,2023-24,2024-03-31,18241277.0,1482531.0,49681.7,397.00348418029176,RevenueFromOperations,per_rupee,397.003,2024-08-08,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+JINDALSTEL.NS,2024-25,2025-03-31,21490000.0,1010000.0,49143.37,457.8440591274062,RevenueFromOperations,,683.149,2025-08-08,,,,,parsed,NSE BRSR XBRL; denominator forced to RevenueFromOperations; the filing tagged no usable intensity to reconcile against
+JIOFIN.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+JIOFIN.NS,2022-23,2023-03-31,,,,,,,,,,,,,,
+JIOFIN.NS,2023-24,2024-03-31,0.0,80.9,638.067682838,0.1267890572990198,RevenueFromOperations,per_rupee,0.127,2024-08-08,,,,,parsed,"QUARANTINED 13 Dec 2026: Scope 1+2 as filed is not a possible annual total for a listed company, so the numerator's unit was misread -- almost always million tonnes parsed as tonnes. Recoverable by rescaling the numerator, which fetch_brsr does not yet validate."
+JIOFIN.NS,2024-25,2025-03-31,0.0,128.0,805.56,0.1588956750583445,RevenueFromOperations,per_rupee,0.159,2025-08-05,,,,,parsed,"QUARANTINED 13 Dec 2026: Scope 1+2 as filed is not a possible annual total for a listed company, so the numerator's unit was misread -- almost always million tonnes parsed as tonnes. Recoverable by rescaling the numerator, which fetch_brsr does not yet validate."
+JSWSTEEL.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+JSWSTEEL.NS,2022-23,2023-03-31,46941683.0,2417702.0,130039.0,379.57370481163343,RevenueFromOperations,per_lakh,3800.0,2023-07-07,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+JSWSTEEL.NS,2023-24,2024-03-31,52106566.0,1061079.0,133609.0,397.9346076985832,RevenueFromOperations,per_rupee,397.935,2024-07-04,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+JSWSTEEL.NS,2024-25,2025-03-31,53100751.63,1653056.65,125678.0,435.667406228616,RevenueFromOperations,per_rupee,435.667,2025-07-04,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+KOTAKBANK.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+KOTAKBANK.NS,2022-23,2023-03-31,11890.0,69466.0,41333.9,1.9682633383252004,Turnover,per_crore,1.97,2023-08-11,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+KOTAKBANK.NS,2023-24,2024-03-31,8403.9,85788.9,56072.0,1.679854472820659,RevenueFromOperations,per_rupee,1.68,2024-07-29,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+KOTAKBANK.NS,2024-25,2025-03-31,14701.1,87287.2,67880.8637,1.5024602581772983,RevenueFromOperations,per_rupee,1.502,2025-09-19,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+LT.NS,2021-22,2022-03-31,615035.0,274028.0,101000.41,8.802568227198286,Turnover,,893.0,2022-08-16,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover
+LT.NS,2022-23,2023-03-31,690000.0,270000.0,108706.57,8.831112967689073,RevenueFromOperations,,889.0,2023-07-17,,,,,parsed,"NSE BRSR XBRL; recovered 13 Dec 2026; numerator rescaled by 1e+06 against firm reconciled rows (reference 7.01); denominator Turnover  ||  denominator resolved by anchoring 14 Dec 2026: RevenueFromOperations read as crore = 108,707 cr (was 110,501 from Turnover), against this firm's rupee-filed anchor of 126,236 cr"
+LT.NS,2023-24,2024-03-31,635646.0,349682.0,126235.87,7.805451810170913,RevenueFromOperations,per_crore,7.8054518102,2024-06-11,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+LT.NS,2024-25,2025-03-31,603953.0,282341.0,142509.0,6.219214225066487,RevenueFromOperations,per_crore,6.2192142251,2025-05-26,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+LTIM.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+LTIM.NS,2022-23,2023-03-31,2604.0,15717.0,33183.0,0.5521200614772624,Turnover,per_crore,0.55,2023-06-28,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+LTIM.NS,2023-24,2024-03-31,1663.0,22937.0,35517.0,0.6926260663907424,Turnover,per_crore,0.69,2024-06-03,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+LTIM.NS,2024-25,2025-03-31,1542.0,18239.0,38008.1009632,0.5204416821338234,RevenueFromOperations,per_rupee,0.52,2025-05-07,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+LUPIN.NS,2021-22,2022-03-31,85845.0,359447.0,11771.6658002,37.827441549728206,Turnover,per_million,37.8,2022-08-12,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+LUPIN.NS,2022-23,2023-03-31,86910.0,323845.0,11258.8334295,36.48290940371799,Turnover,per_million,36.0,2023-09-15,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+LUPIN.NS,2023-24,2024-03-31,61474.0,263905.0,14666.5,22.185183922544574,RevenueFromOperations,per_rupee,22.185,2024-07-12,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+LUPIN.NS,2024-25,2025-03-31,80181.0,245290.0,16458.58,19.77515678752359,RevenueFromOperations,per_rupee,19.775,2025-07-21,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+M&M.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+M&M.NS,2022-23,2023-03-31,58935.0,202306.0,84960.262303723,3.0748610340454694,Turnover,,,2023-07-03,,,,,parsed,"NSE BRSR XBRL; filing did not tag an intensity, so this row is UNRECONCILED - scope1+scope2 and revenue taken as filed"
+M&M.NS,2023-24,2024-03-31,60359.0,209007.0,98763.427827008,2.727386097532135,RevenueFromOperations,per_rupee,2.727,2025-06-28,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+M&M.NS,2024-25,2025-03-31,67829.0,249830.0,116483.68,2.7270687189827796,RevenueFromOperations,per_rupee,2.727,2025-06-28,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+MARUTI.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+MARUTI.NS,2022-23,2023-03-31,223289.0,206626.0,117522.9194288,3.658137511300163,Turnover,per_crore,3.66,2023-08-10,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+MARUTI.NS,2023-24,2024-03-31,212545.0,202067.0,140932.6,2.941916916313188,RevenueFromOperations,per_crore,2.9419169163,2024-08-05,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+MARUTI.NS,2024-25,2025-03-31,225537.0,215368.0,151900.0793068,2.902598879553464,RevenueFromOperations,per_rupee,2.903,2025-08-05,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+MAXHEALTH.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+MAXHEALTH.NS,2022-23,2023-03-31,,,,,,,,,,,,,,
+MAXHEALTH.NS,2023-24,2024-03-31,5589.0,42123.0,5406.02,8.825716516032127,RevenueFromOperations,per_rupee,8.826,2024-08-26,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+MAXHEALTH.NS,2024-25,2025-03-31,7264.37,53359.93,7028.46,8.625545283034976,RevenueFromOperations,per_rupee,86.26100000000001,2025-07-05,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+NESTLEIND.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+NESTLEIND.NS,2022-23,2022-12-31,192678.0,128646.0,16896.958995641002,19.01667631926512,TotalRevenueOfTheCompany,per_million,19.02,2024-06-15,,,,,parsed,NSE BRSR XBRL; TotalRevenueOfTheCompany reconciled against the filed figure
+NESTLEIND.NS,2023-24,2024-03-31,231324.0,151936.0,24393.8887548,15.711312118064232,TotalRevenueOfTheCompany,per_million,15.79,2024-06-15,,,,,parsed,NSE BRSR XBRL; TotalRevenueOfTheCompany reconciled against the filed figure
+NESTLEIND.NS,2024-25,2025-03-31,147573.0,181638.0,20077.496505,16.3970144344448,RevenueFromOperations,per_rupee,16.397,2025-06-27,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+NMDC.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+NMDC.NS,2022-23,2023-03-31,,,,,,,,,,,,,,
+NMDC.NS,2023-24,2024-03-31,75175.76,59150.0,21294.0,6.308150652766038,RevenueFromOperations,per_rupee,6.308,2024-09-12,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+NMDC.NS,2024-25,2025-03-31,103482.0,84202.0,23668.0,7.92986310630387,RevenueFromOperations,per_rupee,7.93,2025-08-20,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+NTPC.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+NTPC.NS,2022-23,2023-03-31,335720000.0,70000.0,177977.17,1886.702659672586,RevenueFromOperations,,0.01,2023-08-28,,,,,parsed,"NSE BRSR XBRL; recovered 13 Dec 2026; numerator rescaled by 1e+06 against firm reconciled rows (reference 1.92e+03); denominator Turnover  ||  denominator resolved by anchoring 14 Dec 2026: RevenueFromOperations read as rupees = 177,977 cr (was 167,724 from Turnover), against this firm's rupee-filed anchor of 184,275 cr"
+NTPC.NS,2023-24,2024-03-31,352470000.0,70000.0,181165.86,1945.9516268683296,RevenueFromOperations,,0.002,2024-08-06,,,,,parsed,"NSE BRSR XBRL; denominator FORCED to RevenueFromOperations. The firm filed an intensity of 0.002, implying it divided by a different revenue figure; this panel uses 1946 for cross-firm comparability"
+NTPC.NS,2024-25,2025-03-31,326959946.44,64979.66,188138.06,1738.2178071784094,RevenueFromOperations,per_rupee,1923.253,2025-08-07,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+ONGC.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+ONGC.NS,2022-23,2023-03-31,8545142.0,351444.0,163143.867,54.53215106149225,RevenueFromOperations,,2.1,2023-08-23,,,,,parsed,"NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover  ||  denominator resolved by anchoring 14 Dec 2026: RevenueFromOperations read as rupees = 163,144 cr (was 155,517 from Turnover), against this firm's rupee-filed anchor of 143,513 cr"
+ONGC.NS,2023-24,2024-03-31,8961199.0,402000.0,149180.319,62.76430472038339,RevenueFromOperations,per_rupee,62.764,2024-08-07,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+ONGC.NS,2024-25,2025-03-31,9002041.0,498787.0,137846.29,68.92334933352214,RevenueFromOperations,per_rupee,68.923,2025-08-07,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+PNB.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+PNB.NS,2022-23,2023-03-31,7866.0,208860.0,97286.64,2.2277056746949015,RevenueFromOperations,per_rupee,2.228,2023-07-04,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+PNB.NS,2023-24,2024-03-31,8494.0,197089.0,120285.16,1.7091302035928622,RevenueFromOperations,per_rupee,1.709,2024-06-07,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+PNB.NS,2024-25,2025-03-31,10621.0,174100.0,138070.1,1.3378783675828438,RevenueFromOperations,per_rupee,1.338,2025-07-02,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+POWERGRID.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+POWERGRID.NS,2022-23,2023-03-31,119517.0,237554.0,45581.28,7.833720334312683,Turnover,per_crore,7.83,2023-08-09,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+POWERGRID.NS,2023-24,2024-03-31,73497.0,270872.0,45843.1,7.51190473593627,RevenueFromOperations,per_crore,7.5119047359,2024-08-06,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+POWERGRID.NS,2024-25,2025-03-31,49785.0,267643.0,45792.32,6.931904738611191,RevenueFromOperations,per_crore,6.9319047386,2025-08-03,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+RELIANCE.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+RELIANCE.NS,2022-23,2023-03-31,37095658.0,850070.0,578088.4491783,65.64000379861662,RevenueFromOperations,,65.64,2023-08-14,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+RELIANCE.NS,2023-24,2024-03-31,36900275.0,781764.0,574956.4896449,65.53894021315052,RevenueFromOperations,per_rupee,65.539,2024-08-07,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+RELIANCE.NS,2024-25,2025-03-31,36459294.0,1470097.0,557162.8286325759,68.0759538339783,RevenueFromOperations,per_rupee,68.076,2025-08-07,,standalone,,,parsed,verified against filing PDF  ||  NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure  ||  NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure  ||  NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+SAMMAANCAP.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+SAMMAANCAP.NS,2022-23,2023-03-31,1551.55,2983.73,7363.76,0.6158918813214987,RevenueFromOperations,per_crore,0.6158918813,2024-09-05,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+SAMMAANCAP.NS,2023-24,2024-03-31,384.36,2235.84,7379.99,0.3550411314920481,RevenueFromOperations,per_crore,0.3550411315,2024-09-05,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+SAMMAANCAP.NS,2024-25,2025-03-31,365.72,2589.26,7610.4,0.3882818248712289,RevenueFromOperations,per_crore,0.3882818249,2025-09-06,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+SBILIFE.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+SBILIFE.NS,2022-23,2023-03-31,86.72999999999999,4902.24,67316.0,0.0741126923762552,Turnover,,70000.0,2023-08-04,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; numerator rescaled by 1e-06 against firm reconciled rows (reference 0.231); denominator Turnover
+SBILIFE.NS,2023-24,2024-03-31,2735.11,15260.1,81430.638576778,0.2209881970044109,RevenueFromOperations,per_rupee,0.221,2024-08-03,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+SBILIFE.NS,2024-25,2025-03-31,4108.54,16384.35,84984.629068,0.24113642931362,RevenueFromOperations,per_rupee,0.241,2025-08-07,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+SBIN.NS,2021-22,2022-03-31,547.0,1144641.0,316021.2044,3.6237694941206926,Turnover,,,2022-08-14,,,,,parsed,"NSE BRSR XBRL; filing did not tag an intensity, so this row is UNRECONCILED - scope1+scope2 and revenue taken as filed"
+SBIN.NS,2022-23,2023-03-31,259258.0,695351.0,368719.0,2.5889878199930028,Turnover,per_crore,2.59,2023-06-05,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+SBIN.NS,2023-24,2024-03-31,147241.0,622670.0,427103.2553,1.8026343523399504,RevenueFromOperations,,1.8,2024-05-27,,,,,parsed,"NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover  ||  denominator resolved by anchoring 14 Dec 2026: RevenueFromOperations read as rupees = 427,103 cr (was 466,813 from Turnover), against this firm's rupee-filed anchor of 466,813 cr"
+SBIN.NS,2024-25,2025-03-31,49583.35,656819.49,481333.433,1.4675956240920418,RevenueFromOperations,per_rupee,1.468,2025-05-22,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+SHREECEM.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+SHREECEM.NS,2022-23,2023-03-31,,,,,,,,,,,,,,
+SHREECEM.NS,2023-24,2024-03-31,21945939.0,369603.0,19585.528114366,1139.3893424620771,RevenueFromOperations,per_rupee,1139.389,2024-07-12,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+SHREECEM.NS,2024-25,2025-03-31,21308522.52,428147.02,18037.3346291,1205.0932128814522,RevenueFromOperations,per_rupee,1205.093,2025-07-11,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+SHRIRAMFIN.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+SHRIRAMFIN.NS,2022-23,2023-03-31,37129.59,19374.46,29802.889290334,1.8959252389776184,Turnover,,0.1,2023-06-01,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover
+SHRIRAMFIN.NS,2023-24,2024-03-31,3963.44,20219.56,34997.5878547,0.6909904791267591,RevenueFromOperations,per_rupee,0.6910000000000001,2024-07-09,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+SHRIRAMFIN.NS,2024-25,2025-03-31,4236.19,24663.04,41859.469997324,0.6903869065195397,RevenueFromOperations,per_rupee,0.69,2025-06-24,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+SUNPHARMA.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+SUNPHARMA.NS,2022-23,2023-03-31,41174.0,261803.0,20812.14,14.557705262409344,TotalRevenueOfTheCompany,per_crore,1.49,2023-07-30,,,,,parsed,NSE BRSR XBRL; TotalRevenueOfTheCompany reconciled against the filed figure
+SUNPHARMA.NS,2023-24,2024-03-31,111175.0,237766.0,20275.17,17.210262601990514,Turnover,per_rupee,17.0,2024-07-09,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+SUNPHARMA.NS,2024-25,2025-03-31,156242.0,236080.0,23003.33,17.055008992176347,RevenueFromOperations,per_rupee,17.055,2025-07-04,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+TATACONSUM.NS,2021-22,2022-03-31,11145.0,20309.0,7932.0,3.965456379223399,Turnover,per_crore,3.97,2022-08-16,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+TATACONSUM.NS,2022-23,2023-03-31,6158.0,15350.0,9475.287766,2.269904675315167,TotalRevenueOfTheCompany,per_crore,2.52,2023-05-23,,,,,parsed,NSE BRSR XBRL; TotalRevenueOfTheCompany reconciled against the filed figure
+TATACONSUM.NS,2023-24,2024-03-31,61501.0,37282.0,10355.01,9.539633472106738,Turnover,per_crore,9.54,2024-05-22,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+TATACONSUM.NS,2024-25,2025-03-31,64943.0,71211.0,17618.3,7.7279873767616625,RevenueFromOperations,per_rupee,7.728000000000001,2025-06-27,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+TATAMOTORS.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+TATAMOTORS.NS,2022-23,2023-03-31,42200.0,185394.0,65009.35,3.500942556724533,Turnover,per_crore,3.5,2023-07-15,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+TATAMOTORS.NS,2023-24,2024-03-31,43325.0,164749.0,71878.0,2.8948217813517347,Turnover,per_rupee,2.89,2024-05-31,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+TATAMOTORS.NS,2024-25,2025-03-31,43754.0,131407.0,68023.0,2.5750260941152256,RevenueFromOperations,per_rupee,2.575,2025-06-19,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+TATAPOWER.NS,2021-22,2022-03-31,27330000.0,285000.0,42576.0,648.6048478015783,Turnover,,,2022-08-15,,,,,parsed,"NSE BRSR XBRL; filing did not tag an intensity, so this row is UNRECONCILED - scope1+scope2 and revenue taken as filed"
+TATAPOWER.NS,2022-23,2023-03-31,,,,,,,,,,,,,,
+TATAPOWER.NS,2023-24,2024-03-31,38671851.0,2886646.0,61542.0,675.2867472620325,RevenueFromOperations,per_rupee,675.287,2024-06-21,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+TATAPOWER.NS,2024-25,2025-03-31,41352681.0,3201561.0,64502.0,690.7420235031472,RevenueFromOperations,per_rupee,690.742,2025-06-11,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+TATASTEEL.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+TATASTEEL.NS,2022-23,2023-03-31,75750000.0,5200000.0,142913.322455573,566.42724841251,RevenueFromOperations,,,2023-06-15,,,,,parsed,"NSE BRSR XBRL; filing did not tag an intensity, so this row is UNRECONCILED - scope1+scope2 and revenue taken as filed"
+TATASTEEL.NS,2023-24,2024-03-31,56000000.0,7000000.0,140987.428772564,446.848350583295,RevenueFromOperations,,,2024-06-24,,,,,parsed,NSE BRSR XBRL; denominator forced to RevenueFromOperations; the filing tagged no usable intensity to reconcile against
+TATASTEEL.NS,2024-25,2025-03-31,61000000.0,5000000.0,132516.671955231,498.05053980149177,RevenueFromOperations,,,2025-06-24,,,,,parsed,NSE BRSR XBRL; denominator forced to RevenueFromOperations; the filing tagged no usable intensity to reconcile against
+TCS.NS,2021-22,2022-03-31,16684.0,141045.0,191754.0,0.8225591121958342,Turnover,,,2022-08-12,,,,,parsed,"NSE BRSR XBRL; filing did not tag an intensity, so this row is UNRECONCILED - scope1+scope2 and revenue taken as filed"
+TCS.NS,2022-23,2023-03-31,20972.0,117265.0,225458.0,0.613138589005491,RevenueFromOperations,per_rupee,0.613,2023-06-07,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+TCS.NS,2023-24,2024-03-31,21949.0,73722.0,240893.0,0.3971514323786909,RevenueFromOperations,per_rupee,0.3969999999999999,2024-06-12,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+TCS.NS,2024-25,2025-03-31,20494.8,55599.0,255324.0,0.2980283874606382,RevenueFromOperations,per_rupee,0.298,2025-06-30,,,,,parsed,NOT VERIFIED: the NSE attachment URL returns no document  ||  NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure  ||  NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure  ||  NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+TECHM.NS,2021-22,2022-03-31,8995.81,57851.87,34726.1263186,1.924996741263222,Turnover,,1.4972,2022-09-01,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover
+TECHM.NS,2022-23,2023-03-31,8611.1,60049.92,53290.1674229,1.288436935375339,RevenueFromOperations,,1.0,2023-09-12,,,,,parsed,"NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover  ||  denominator resolved by anchoring 14 Dec 2026: RevenueFromOperations read as rupees = 53,290 cr (was 42,657 from Turnover), against this firm's rupee-filed anchor of 52,988 cr"
+TECHM.NS,2023-24,2024-03-31,10574.0,68088.0,51995.541919,1.512860470279196,RevenueFromOperations,per_rupee,1.513,2024-07-03,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+TECHM.NS,2024-25,2025-03-31,12435.0,76735.0,52988.3,1.682824321595522,RevenueFromOperations,per_rupee,1.6829999999999998,2025-06-23,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+TITAN.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+TITAN.NS,2022-23,2023-03-31,3686.73,18792.5,38569.0,0.5828315486530633,Turnover,per_crore,0.58,2023-08-30,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+TITAN.NS,2023-24,2024-03-31,3821.0,22794.0,47113.1692556,0.5649163582183865,RevenueFromOperations,per_rupee,0.5650000000000001,2024-06-18,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+TITAN.NS,2024-25,2025-03-31,3952.0,26326.0,54842.417968,0.552090901930453,RevenueFromOperations,per_rupee,0.5519999999999999,2025-06-27,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+TMPV.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+TMPV.NS,2022-23,2023-03-31,,,,,,,,,,,,,,
+TMPV.NS,2023-24,2024-03-31,,,,,,,,,,,,,,
+TMPV.NS,2024-25,2025-03-31,43754.0,131407.0,68023.0,2.5750260941152256,RevenueFromOperations,per_rupee,2.575,2026-06-15,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+TRENT.NS,2021-22,2022-03-31,612.0,40119.0,4159.7079097,9.791793290346089,Turnover,,,2022-08-09,,,,,parsed,"NSE BRSR XBRL; filing did not tag an intensity, so this row is UNRECONCILED - scope1+scope2 and revenue taken as filed"
+TRENT.NS,2022-23,2023-03-31,7968.0,41298.0,7715.1909908,6.3855839808434265,Turnover,,11.862,2023-06-02,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+TRENT.NS,2023-24,2024-03-31,4781.98,123419.08,11926.556429055,10.749210030791597,RevenueFromOperations,per_rupee,10.749,2024-06-03,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+TRENT.NS,2024-25,2025-03-31,7022.69,182813.59,16668.105496932,11.389193573015366,RevenueFromOperations,per_rupee,11.389,2025-06-11,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+ULTRACEMCO.NS,2021-22,2022-03-31,61453953.42,1049149.39,51708.0,1208.7704573760348,Turnover,,,2022-09-21,,,,,parsed,"NSE BRSR XBRL; filing did not tag an intensity, so this row is UNRECONCILED - scope1+scope2 and revenue taken as filed"
+ULTRACEMCO.NS,2022-23,2023-03-31,62530455.0,1695035.71,63239.98,1015.5836657443598,RevenueFromOperations,,10300.0,2023-07-19,,,,,parsed,"NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover  ||  denominator resolved by anchoring 14 Dec 2026: RevenueFromOperations read as crore = 63,240 cr (was 62,338 from Turnover), against this firm's rupee-filed anchor of 72,882 cr"
+ULTRACEMCO.NS,2023-24,2024-03-31,71237860.0,1884386.58,70908.14,1031.224998709598,RevenueFromOperations,per_crore,1031.2249987096,2024-07-22,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+ULTRACEMCO.NS,2024-25,2025-03-31,81107852.0,1884213.56,75955.13,1092.6459550526738,RevenueFromOperations,per_crore,1092.6459550527,2025-07-28,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+UPL.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+UPL.NS,2022-23,2023-03-31,787994.0,240118.0,18783.718738,54.73420968128638,Turnover,,54.736,2023-07-28,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+UPL.NS,2023-24,2024-03-31,665867.0,158377.0,12672.0,65.04450757575758,RevenueFromOperations,per_rupee,65.045,2024-08-02,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+UPL.NS,2024-25,2025-03-31,657111.0,160730.0,11462.9117591,71.34670642044723,RevenueFromOperations,per_rupee,71.347,2025-07-03,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+VEDL.NS,2021-22,2022-03-31,59486747.0,3342745.0,131192.0,478.9125251539728,Turnover,per_million,479.4,2022-08-18,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+VEDL.NS,2022-23,2023-03-31,57147242.0,8571214.0,145404.0,451.97144507716433,Turnover,per_crore,451.0,2023-06-20,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+VEDL.NS,2023-24,2024-03-31,61288838.0,4561384.17,143727.0,458.1618079414446,RevenueFromOperations,per_rupee,458.162,2024-06-19,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+VEDL.NS,2024-25,2025-03-31,63324730.0,3594210.0,152968.0,437.47018984362745,RevenueFromOperations,per_rupee,437.47,2025-06-19,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+WIPRO.NS,2021-22,2022-03-31,9571.0,72973.0,59574.4,1.3855615834989523,Turnover,,,2022-08-16,,,,,parsed,"NSE BRSR XBRL; filing did not tag an intensity, so this row is UNRECONCILED - scope1+scope2 and revenue taken as filed"
+WIPRO.NS,2022-23,2023-03-31,9640.0,59120.0,67753.4,1.0148568189935856,Turnover,,0.8,2023-07-27,,,,,parsed,NSE BRSR XBRL; recovered 13 Dec 2026; denominator Turnover
+WIPRO.NS,2023-24,2024-03-31,6515.4,32412.51,66792.4,0.5828194525125613,RevenueFromOperations,per_rupee,0.583,2024-06-24,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+WIPRO.NS,2024-25,2025-03-31,8046.0,23416.0,89088.4,0.3531548439527481,RevenueFromOperations,per_rupee,0.353,2025-06-21,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+YESBANK.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+YESBANK.NS,2022-23,2023-03-31,3541.4,37468.12,26624.0801821,1.5403168755317855,Turnover,,1.554,2023-09-01,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+YESBANK.NS,2023-24,2024-03-31,3450.23,37442.55,32700.2371,1.2505346635544734,RevenueFromOperations,per_rupee,1.251,2024-07-23,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+YESBANK.NS,2024-25,2025-03-31,4585.69,29408.03,36751.7730547,0.9249545579584688,RevenueFromOperations,per_rupee,0.925,2025-07-26,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+ZEEL.NS,2021-22,2022-03-31,,,,,,,,,,,,,,
+ZEEL.NS,2022-23,2023-03-31,7071.09,12347.01,7695.11,2.523433713098318,Turnover,per_crore,2.52,2023-11-26,,,,,parsed,NSE BRSR XBRL; Turnover reconciled against the filed figure
+ZEEL.NS,2023-24,2024-03-31,5468.82,11464.69,11225.0,1.508553229398664,RevenueFromOperations,per_rupee,2.069,2024-11-05,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure
+ZEEL.NS,2024-25,2025-03-31,6065.1,8340.66,11533.4,1.2490471153345934,RevenueFromOperations,per_rupee,1.249,2025-08-20,,,,,parsed,NSE BRSR XBRL; RevenueFromOperations reconciled against the filed figure

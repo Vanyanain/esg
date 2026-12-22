@@ -1,0 +1,18 @@
+{
+  "fetched_on": "2026-12-11",
+  "source": "yfinance / Yahoo Finance, auto_adjust=True",
+  "purpose": "names required by the as-of universe that are absent from prices_nifty50.parquet; kept separate so Phase 1 results do not move",
+  "history_file": "data/nifty50_constituents_wikipedia.csv",
+  "aligned_to": "prices_nifty50.parquet index",
+  "start": "2015-01-01",
+  "end": "2026-12-10",
+  "n_requested": 34,
+  "n_tickers": 30,
+  "n_days": 2947,
+  "dropped": [
+    "CAIRN.NS",
+    "HDFC.NS",
+    "IDFC.NS",
+    "LTIM.NS"
+  ]
+}

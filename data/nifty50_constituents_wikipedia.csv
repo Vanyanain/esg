@@ -1,0 +1,86 @@
+ticker,company,effective_from,effective_to,change_event,provenance,symbol_check
+ACC.NS,ACC,,2017-09-29,replaced by Bajaj Finance,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+ADANIENT.NS,Adani Enterprises,2022-09-30,,replaced Shree Cement,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+ADANIPORTS.NS,Adani Ports & SEZ,2015-09-28,,replaced NMDC,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+AMBUJACEM.NS,Ambuja Cements,,2018-04-02,replaced by Bajaj Finserv,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+APOLLOHOSP.NS,Apollo Hospitals,2022-03-31,,replaced Indian Oil Corporation,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+ASIANPAINT.NS,Asian Paints,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+AUROPHARMA.NS,Aurobindo Pharma,2016-04-01,2018-04-02,replaced Cairn India,wikipedia_unverified,verified: 2946 trading days 2015-01-01..2026-12-09
+AXISBANK.NS,Axis Bank,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+BAJAJ-AUTO.NS,Bajaj Auto,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+BAJAJFINSV.NS,Bajaj Finserv,2018-04-02,,replaced Ambuja Cements,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+BAJFINANCE.NS,Bajaj Finance,2017-09-29,,replaced ACC,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+BANKBARODA.NS,Bank of Baroda,,2017-09-29,replaced by Hindustan Petroleum,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+BEL.NS,Bharat Electronics,2024-09-30,,replaced Divi's Laboratories,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+BHARTIARTL.NS,Bharti Airtel,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+BHEL.NS,BHEL,,2017-03-31,replaced by Indiabulls Housing Finance,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+BOSCHLTD.NS,Bosch India,2015-05-29,2018-04-02,replaced IDFC,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+BPCL.NS,Bharat Petroleum,,2025-03-28,replaced by Jio Financial Services,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+BRITANNIA.NS,Britannia Industries,2019-03-29,2025-03-28,replaced Hindustan Petroleum,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+BSE.NS,BSE,2026-09-30,,replaced Wipro,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+CAIRN.NS,Cairn India,,2016-04-01,replaced by Aurobindo Pharma,wikipedia_unverified,"NO PRICE DATA: merged into Vedanta, April 2017 - no separate series"
+CIPLA.NS,Cipla,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+COALINDIA.NS,Coal India,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+DIVISLAB.NS,Divi's Laboratories,2020-09-25,2024-09-30,replaced Bharti Infratel,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+DLF.NS,DLF,,2015-03-27,replaced by Idea Cellular,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+DRREDDY.NS,Dr. Reddy's Laboratories,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+EICHERMOT.NS,Eicher Motors,2016-04-01,,replaced Vedanta,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+ETERNAL.NS,Eternal,2025-03-28,,replaced Britannia Industries,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+GAIL.NS,GAIL,,2021-03-31,replaced by Tata Consumer Products,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+GRASIM.NS,Grasim Industries,,2017-05-26,replaced by Vedanta,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+GRASIM.NS,Grasim Industries,2018-04-02,,replaced Aurobindo Pharma,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+HCLTECH.NS,HCLTech,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+HDFC.NS,HDFC,,2023-07-13,replaced by LTIMindtree,wikipedia_unverified,"NO PRICE DATA: merged into HDFC Bank, July 2023 - no separate series. Was a top-weight constituent for most of the sample, so its absence is the single biggest hole in any as-of universe"
+HDFCBANK.NS,HDFC Bank,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+HDFCLIFE.NS,HDFC Life,2020-07-31,,replaced Vedanta,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+HEROMOTOCO.NS,Hero MotoCorp,,2025-09-30,replaced by IndiGo,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+HINDALCO.NS,Hindalco Industries,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+HINDPETRO.NS,Hindustan Petroleum,2017-09-29,2019-03-29,replaced Bank of Baroda,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+HINDUNILVR.NS,Hindustan Unilever,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+ICICIBANK.NS,ICICI Bank,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+IDEA.NS,Idea Cellular,2015-03-27,2017-03-31,replaced DLF,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+IDFC.NS,IDFC,,2015-05-29,replaced by Bosch India,wikipedia_unverified,"NO PRICE DATA: IDFCFIRSTB.NS exists but is a DIFFERENT entity (the demerged bank), not a substitute for IDFC Ltd"
+INDIGO.NS,IndiGo,2025-09-30,,replaced Hero MotoCorp,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+INDUSINDBK.NS,IndusInd Bank,,2025-09-30,replaced by Max Healthcare,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+INDUSTOWER.NS,Bharti Infratel,2016-04-01,2020-09-25,replaced Punjab National Bank,wikipedia_unverified,renamed Indus Towers in Nov 2020; Yahoo carries the series under the new symbol
+INFY.NS,Infosys,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+IOC.NS,Indian Oil Corporation,2017-03-31,2022-03-31,replaced Idea Cellular,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+ITC.NS,ITC,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+JINDALSTEL.NS,Jindal Steel & Power,,2015-03-27,replaced by Yes Bank,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+JIOFIN.NS,Jio Financial Services,2025-03-28,,replaced Bharat Petroleum,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+JSWSTEEL.NS,JSW Steel,2018-09-28,,replaced Lupin,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+KOTAKBANK.NS,Kotak Mahindra Bank,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+LT.NS,Larsen & Toubro,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+LTIM.NS,LTIMindtree,2023-07-13,2024-09-30,replaced HDFC,wikipedia_unverified,NO PRICE DATA: LTIM.NS returns 404 on Yahoo; try LTI.NS or a non-Yahoo source
+LUPIN.NS,Lupin,,2018-09-28,replaced by JSW Steel,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+M&M.NS,Mahindra & Mahindra,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+MARUTI.NS,Maruti Suzuki,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+MAXHEALTH.NS,Max Healthcare,2025-09-30,,replaced IndusInd Bank,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+NESTLEIND.NS,Nestlé India,2019-09-27,,replaced Indiabulls Housing Finance,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+NMDC.NS,NMDC,,2015-09-28,replaced by Adani Ports & SEZ,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+NTPC.NS,NTPC,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+ONGC.NS,Oil and Natural Gas Corporation,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+PNB.NS,Punjab National Bank,,2016-04-01,replaced by Bharti Infratel,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+POWERGRID.NS,Power Grid,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+RELIANCE.NS,Reliance Industries,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+SAMMAANCAP.NS,Indiabulls Housing Finance,2017-03-31,2019-09-27,replaced BHEL,wikipedia_unverified,renamed Sammaan Capital; Yahoo carries the series under the new symbol
+SBILIFE.NS,SBI Life Insurance Company,2020-09-25,,replaced Zee Entertainment Enterprises,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+SBIN.NS,State Bank of India,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+SHREECEM.NS,Shree Cement,2020-03-19,2022-09-30,replaced Yes Bank,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+SHRIRAMFIN.NS,Shriram Finance,2024-03-28,,replaced UPL,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+SUNPHARMA.NS,Sun Pharma,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+TATACONSUM.NS,Tata Consumer Products,2021-03-31,,replaced GAIL,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+TATAPOWER.NS,Tata Power,,2017-09-29,replaced by UPL,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+TATASTEEL.NS,Tata Steel,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+TCS.NS,Tata Consultancy Services,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+TECHM.NS,Tech Mahindra,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+TITAN.NS,Titan Company,2018-04-02,,replaced Bosch India,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+TMPV.NS,Tata Motors Passenger Vehicles,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+TRENT.NS,Trent,2024-09-30,,replaced LTIMindtree,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+ULTRACEMCO.NS,UltraTech Cement,,,,wikipedia_unverified,"current constituent, symbol from the NSE Indices table"
+UPL.NS,UPL,2017-09-29,2024-03-28,replaced Tata Power,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+VEDL.NS,Vedanta,,2016-04-01,replaced by Eicher Motors,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+VEDL.NS,Vedanta,2017-05-26,2020-07-31,replaced Grasim Industries,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+WIPRO.NS,Wipro,,2026-09-30,replaced by BSE,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+YESBANK.NS,Yes Bank,2015-03-27,2020-03-19,replaced Jindal Steel & Power,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09
+ZEEL.NS,Zee Entertainment Enterprises,,2020-09-25,replaced by SBI Life Insurance Company,wikipedia_unverified,verified: 2947 trading days 2015-01-01..2026-12-09

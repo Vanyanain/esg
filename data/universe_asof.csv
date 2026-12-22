@@ -1,0 +1,85 @@
+ticker,company,nse_sector,carbon_bucket,provenance,bucket_fit
+RELIANCE.NS,Reliance Industries,Oil Gas & Consumable Fuels,oil_gas,current_membership,good
+TCS.NS,Tata Consultancy Services,Information Technology,it,current_membership,good
+HDFCBANK.NS,HDFC Bank,Financial Services,financials,current_membership,good
+INFY.NS,Infosys,Information Technology,it,current_membership,good
+ICICIBANK.NS,ICICI Bank,Financial Services,financials,current_membership,good
+HINDUNILVR.NS,Hindustan Unilever,Fast Moving Consumer Goods,fmcg,current_membership,good
+ITC.NS,ITC,Fast Moving Consumer Goods,fmcg,current_membership,good
+SBIN.NS,State Bank of India,Financial Services,financials,current_membership,good
+BHARTIARTL.NS,Bharti Airtel,Telecommunication,telecom,current_membership,good
+KOTAKBANK.NS,Kotak Mahindra Bank,Financial Services,financials,current_membership,good
+LT.NS,Larsen & Toubro,Construction,construction,current_membership,good
+AXISBANK.NS,Axis Bank,Financial Services,financials,current_membership,good
+ASIANPAINT.NS,Asian Paints,Consumer Durables,chemicals,current_membership,good
+MARUTI.NS,Maruti Suzuki India,Automobile,auto,current_membership,good
+BAJFINANCE.NS,Bajaj Finance,Financial Services,financials,current_membership,good
+HCLTECH.NS,HCL Technologies,Information Technology,it,current_membership,good
+SUNPHARMA.NS,Sun Pharmaceutical Industries,Healthcare,pharma,current_membership,good
+TITAN.NS,Titan Company,Consumer Durables,consumer_durables,current_membership,good
+ULTRACEMCO.NS,UltraTech Cement,Construction Materials,cement,current_membership,good
+WIPRO.NS,Wipro,Information Technology,it,current_membership,good
+NESTLEIND.NS,Nestle India,Fast Moving Consumer Goods,fmcg,current_membership,good
+ONGC.NS,Oil & Natural Gas Corporation,Oil Gas & Consumable Fuels,oil_gas,current_membership,good
+NTPC.NS,NTPC,Power,power,current_membership,good
+POWERGRID.NS,Power Grid Corporation of India,Power,power,current_membership,good
+M&M.NS,Mahindra & Mahindra,Automobile,auto,current_membership,good
+TATAMOTORS.NS,Tata Motors,Automobile,auto,current_membership,good
+TATASTEEL.NS,Tata Steel,Metals & Mining,metals,current_membership,good
+JSWSTEEL.NS,JSW Steel,Metals & Mining,metals,current_membership,good
+HINDALCO.NS,Hindalco Industries,Metals & Mining,metals,current_membership,good
+COALINDIA.NS,Coal India,Oil Gas & Consumable Fuels,mining,current_membership,good
+GRASIM.NS,Grasim Industries,Construction Materials,cement,current_membership,good
+ADANIPORTS.NS,Adani Ports & SEZ,Services,logistics,current_membership,good
+ADANIENT.NS,Adani Enterprises,Metals & Mining,metals,current_membership,good
+BAJAJFINSV.NS,Bajaj Finserv,Financial Services,financials,current_membership,good
+TECHM.NS,Tech Mahindra,Information Technology,it,current_membership,good
+INDUSINDBK.NS,IndusInd Bank,Financial Services,financials,current_membership,good
+DRREDDY.NS,Dr Reddys Laboratories,Healthcare,pharma,current_membership,good
+CIPLA.NS,Cipla,Healthcare,pharma,current_membership,good
+DIVISLAB.NS,Divis Laboratories,Healthcare,pharma,current_membership,good
+BRITANNIA.NS,Britannia Industries,Fast Moving Consumer Goods,fmcg,current_membership,good
+EICHERMOT.NS,Eicher Motors,Automobile,auto,current_membership,good
+HEROMOTOCO.NS,Hero MotoCorp,Automobile,auto,current_membership,good
+BAJAJ-AUTO.NS,Bajaj Auto,Automobile,auto,current_membership,good
+APOLLOHOSP.NS,Apollo Hospitals Enterprise,Healthcare,healthcare_svc,current_membership,good
+TATACONSUM.NS,Tata Consumer Products,Fast Moving Consumer Goods,fmcg,current_membership,good
+SBILIFE.NS,SBI Life Insurance,Financial Services,financials,current_membership,good
+HDFCLIFE.NS,HDFC Life Insurance,Financial Services,financials,current_membership,good
+SHRIRAMFIN.NS,Shriram Finance,Financial Services,financials,current_membership,good
+BPCL.NS,Bharat Petroleum,Oil Gas & Consumable Fuels,oil_gas,current_membership,good
+UPL.NS,UPL,Chemicals,chemicals,current_membership,good
+ACC.NS,ACC,Construction Materials,cement,left_index_or_added_later,good
+AMBUJACEM.NS,Ambuja Cements,Construction Materials,cement,left_index_or_added_later,good
+AUROPHARMA.NS,Aurobindo Pharma,Healthcare,pharma,left_index_or_added_later,good
+BANKBARODA.NS,Bank of Baroda,Financial Services,financials,left_index_or_added_later,good
+BEL.NS,Bharat Electronics,Capital Goods,consumer_durables,left_index_or_added_later,POOR - defence electronics has no bucket; this is an assembly-intensity guess
+BHEL.NS,Bharat Heavy Electricals,Capital Goods,construction,left_index_or_added_later,POOR - heavy engineering; between construction and metals
+BOSCHLTD.NS,Bosch,Automobile,auto,left_index_or_added_later,good
+BSE.NS,BSE,Financial Services,financials,left_index_or_added_later,good
+CAIRN.NS,Cairn India,Oil Gas & Consumable Fuels,oil_gas,left_index_or_added_later,good
+DLF.NS,DLF,Realty,construction,left_index_or_added_later,good
+ETERNAL.NS,Eternal (formerly Zomato),Consumer Services,it,left_index_or_added_later,"fair - platform business, low direct emissions"
+GAIL.NS,GAIL India,Oil Gas & Consumable Fuels,oil_gas,left_index_or_added_later,good
+HDFC.NS,Housing Development Finance,Financial Services,financials,left_index_or_added_later,good
+HINDPETRO.NS,Hindustan Petroleum,Oil Gas & Consumable Fuels,oil_gas,left_index_or_added_later,good
+IDEA.NS,Vodafone Idea,Telecommunication,telecom,left_index_or_added_later,good
+IDFC.NS,IDFC,Financial Services,financials,left_index_or_added_later,good
+INDIGO.NS,InterGlobe Aviation,Services,logistics,left_index_or_added_later,POOR - aviation Scope 1 far exceeds every bucket here
+INDUSTOWER.NS,Indus Towers,Telecommunication,telecom,left_index_or_added_later,good
+IOC.NS,Indian Oil,Oil Gas & Consumable Fuels,oil_gas,left_index_or_added_later,good
+JINDALSTEL.NS,Jindal Steel & Power,Metals & Mining,metals,left_index_or_added_later,good
+JIOFIN.NS,Jio Financial Services,Financial Services,financials,left_index_or_added_later,good
+LTIM.NS,LTIMindtree,Information Technology,it,left_index_or_added_later,good
+LUPIN.NS,Lupin,Healthcare,pharma,left_index_or_added_later,good
+MAXHEALTH.NS,Max Healthcare,Healthcare,healthcare_svc,left_index_or_added_later,good
+NMDC.NS,NMDC,Metals & Mining,mining,left_index_or_added_later,good
+PNB.NS,Punjab National Bank,Financial Services,financials,left_index_or_added_later,good
+SAMMAANCAP.NS,Sammaan Capital,Financial Services,financials,left_index_or_added_later,good
+SHREECEM.NS,Shree Cement,Construction Materials,cement,left_index_or_added_later,good
+TATAPOWER.NS,Tata Power,Power,power,left_index_or_added_later,good
+TMPV.NS,Tata Motors Passenger Vehicles,Automobile,auto,left_index_or_added_later,good
+TRENT.NS,Trent,Consumer Services,fmcg,left_index_or_added_later,"fair - apparel retail, little direct emission"
+VEDL.NS,Vedanta,Metals & Mining,metals,left_index_or_added_later,good
+YESBANK.NS,Yes Bank,Financial Services,financials,left_index_or_added_later,good
+ZEEL.NS,Zee Entertainment,Media,it,left_index_or_added_later,"fair - broadcasting, low direct emission"

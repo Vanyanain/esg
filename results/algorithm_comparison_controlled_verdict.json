@@ -1,0 +1,156 @@
+{
+  "design": "common turnover anchor from the incumbent; this run decides",
+  "seeds": 3,
+  "folds": 8,
+  "n_gen": 2000,
+  "incumbent": "nsga2",
+  "margins": {
+    "delta_hv": 0.025,
+    "hv_train": 0.015,
+    "knee_sharpe": 0.1
+  },
+  "alpha": 0.05,
+  "min_folds_ahead": 6,
+  "max_runtime_ratio": 2.0,
+  "challengers": {
+    "nsga3": {
+      "challenger": "nsga3",
+      "switch": false,
+      "explanation": "no: nothing clears (closest is knee_sharpe, effect +0.0200 <= margin 0.100; p 0.592 >= 0.05; ahead on 5/8 < 6)",
+      "controlled": true,
+      "runtime_ratio": 1.2236015342631676,
+      "runtime_ok": true,
+      "cleared": [],
+      "regressions": [],
+      "criteria": {
+        "hv_train": {
+          "effect": -0.01289637057345945,
+          "se": 0.0060552842231428195,
+          "p_value": 0.0706940682809537,
+          "folds_ahead": 0,
+          "n_folds": 8,
+          "margin": 0.015,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect -0.0129 <= margin 0.015; p 0.071 >= 0.05; ahead on 0/8 < 6"
+        },
+        "delta_hv": {
+          "effect": -0.007950637490936857,
+          "se": 0.009935800479388962,
+          "p_value": 0.4498936403955861,
+          "folds_ahead": 3,
+          "n_folds": 8,
+          "margin": 0.025,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect -0.0080 <= margin 0.025; p 0.450 >= 0.05; ahead on 3/8 < 6"
+        },
+        "knee_sharpe": {
+          "effect": 0.020043026476800944,
+          "se": 0.03571654806366727,
+          "p_value": 0.5921843469357639,
+          "folds_ahead": 5,
+          "n_folds": 8,
+          "margin": 0.1,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect +0.0200 <= margin 0.100; p 0.592 >= 0.05; ahead on 5/8 < 6"
+        }
+      },
+      "notes": []
+    },
+    "smsemoa": {
+      "challenger": "smsemoa",
+      "switch": false,
+      "explanation": "no: nothing clears (closest is knee_sharpe, effect +0.0407 <= margin 0.100; p 0.295 >= 0.05; ahead on 4/8 < 6)",
+      "controlled": true,
+      "runtime_ratio": 1.2393582315235674,
+      "runtime_ok": true,
+      "cleared": [],
+      "regressions": [],
+      "criteria": {
+        "hv_train": {
+          "effect": -0.0005348449209694045,
+          "se": 0.0008109462141643728,
+          "p_value": 0.5306462359936807,
+          "folds_ahead": 3,
+          "n_folds": 8,
+          "margin": 0.015,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect -0.0005 <= margin 0.015; p 0.531 >= 0.05; ahead on 3/8 < 6"
+        },
+        "delta_hv": {
+          "effect": 0.0005093866121346951,
+          "se": 0.004813929765900548,
+          "p_value": 0.9186975080110293,
+          "folds_ahead": 2,
+          "n_folds": 8,
+          "margin": 0.025,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect +0.0005 <= margin 0.025; p 0.919 >= 0.05; ahead on 2/8 < 6"
+        },
+        "knee_sharpe": {
+          "effect": 0.04071687289851554,
+          "se": 0.035942472583043394,
+          "p_value": 0.2945894705743681,
+          "folds_ahead": 4,
+          "n_folds": 8,
+          "margin": 0.1,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect +0.0407 <= margin 0.100; p 0.295 >= 0.05; ahead on 4/8 < 6"
+        }
+      },
+      "notes": []
+    },
+    "spea2": {
+      "challenger": "spea2",
+      "switch": false,
+      "explanation": "no: nothing clears (closest is knee_sharpe, effect +0.0388 <= margin 0.100; p 0.261 >= 0.05)",
+      "controlled": true,
+      "runtime_ratio": 7.537865355970729,
+      "runtime_ok": false,
+      "cleared": [],
+      "regressions": [],
+      "criteria": {
+        "hv_train": {
+          "effect": -0.0031387370398682224,
+          "se": 0.001131945145308136,
+          "p_value": 0.027579870318864858,
+          "folds_ahead": 1,
+          "n_folds": 8,
+          "margin": 0.015,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect -0.0031 <= margin 0.015; ahead on 1/8 < 6"
+        },
+        "delta_hv": {
+          "effect": 0.002385313553847824,
+          "se": 0.0017481049583574913,
+          "p_value": 0.21464790470894468,
+          "folds_ahead": 5,
+          "n_folds": 8,
+          "margin": 0.025,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect +0.0024 <= margin 0.025; p 0.215 >= 0.05; ahead on 5/8 < 6"
+        },
+        "knee_sharpe": {
+          "effect": 0.0387542098383035,
+          "se": 0.03169424087982306,
+          "p_value": 0.2609891648533036,
+          "folds_ahead": 6,
+          "n_folds": 8,
+          "margin": 0.1,
+          "beats": false,
+          "regresses": false,
+          "reason": "effect +0.0388 <= margin 0.100; p 0.261 >= 0.05"
+        }
+      },
+      "notes": []
+    }
+  },
+  "switch": []
+}
