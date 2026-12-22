@@ -68,11 +68,13 @@ re-running anything.
 
 ## License
 
-Code in this repository is released under the MIT License — see
-[`LICENSE`](LICENSE).
+**All rights reserved.** This repository accompanies an unpublished research
+paper and is published so the method and results can be read, checked and
+cited. It is **not** open-source software: no permission is granted to use,
+copy, modify or redistribute any part of it. See [`LICENSE`](LICENSE), and
+contact the copyright holder if you need permission.
 
-The cached data is not ours to license. Prices and the NIFTY 50 index under
-`data/raw/` were fetched from Yahoo Finance via `yfinance`, and the carbon panel
-is derived from SEBI BRSR filings published by NSE. Both stay subject to their
-original providers' terms; the fetch scripts are included so the caches can be
-rebuilt from source.
+The cached data is not ours to license either. Prices and the NIFTY 50 index
+under `data/raw/` were fetched from Yahoo Finance via `yfinance`, and the carbon
+panel is derived from SEBI BRSR filings published by NSE. Both stay subject to
+their original providers' terms.
