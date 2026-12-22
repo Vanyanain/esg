@@ -65,3 +65,14 @@ re-running anything.
 - The hypervolume reference point is fixed at (1.1, 1.1, 1.1) on the normalised
   objectives, **before any run**. It sits outside the unit box, so hypervolume can
   exceed 1; that is a property of the reference choice, not an error.
+
+## License
+
+Code in this repository is released under the MIT License — see
+[`LICENSE`](LICENSE).
+
+The cached data is not ours to license. Prices and the NIFTY 50 index under
+`data/raw/` were fetched from Yahoo Finance via `yfinance`, and the carbon panel
+is derived from SEBI BRSR filings published by NSE. Both stay subject to their
+original providers' terms; the fetch scripts are included so the caches can be
+rebuilt from source.
